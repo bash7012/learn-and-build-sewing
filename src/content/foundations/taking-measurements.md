@@ -3,14 +3,16 @@ title: Taking Measurements
 date: 2026-08-16
 status: draft
 order: 1
+images:
+  - src: /images/stock/lead-measuring.jpg
+    alt: "Placeholder: a yellow measuring tape draped against dark fabric"
 sources:
   - "Winifred Aldrich, Metric Pattern Cutting for Children's Wear and Babywear"
-images: []
 ---
 
-Start here because every later page depends on numbers you can trust. Kids' bodies change quickly, and they do not stand still, so this is as much about a method you can repeat as it is about the tape measure.
+Start here for the proper study path because every later block depends on numbers you can trust. (If you want to sew wearable everyday items right away without taking full body measurements first, start with [Tracing Clothes That Fit](/foundations/tracing-clothes-that-fit)).
 
-Keep exact body measurements private. On this page, focus on *how* you measure, which size you are near, and what to do differently next time.
+I keep my kids' exact body measurements in private notes — they are not published on this site. On this page, focus on *how* you measure, which size you are near, and what to do differently next time.
 
 ## Why children's measurements differ
 
@@ -27,7 +29,7 @@ Keep exact body measurements private. On this page, focus on *how* you measure, 
 
 ## Key measurements
 
-For each point below, tick when it has been taken and write *how* it was taken — keep the exact number in private notes, not on a public page.
+For each point below, tick when it has been taken and write *how* it was taken — exact numbers stay in my private notes, not on this page.
 
 - [ ] Chest
 - [ ] Waist

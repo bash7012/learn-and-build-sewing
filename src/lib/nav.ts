@@ -1,6 +1,7 @@
 import type { CollectionEntry } from 'astro:content';
 
-export const SITE_TITLE = "How to Build and Sew Your Kids' Wardrobe From Scratch";
+export const SITE_TITLE = "Build and Sew Your Kids' Wardrobe From Scratch";
+export { ISSUES_HREF, isIssuesPath } from './issues';
 
 const BRANCH_SLUGS = new Set(['self-drafted', 'graded-pattern']);
 

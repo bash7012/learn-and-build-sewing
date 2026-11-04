@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageIssues from '../../components/PageIssues.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('items');
@@ -22,6 +23,7 @@ const specs = entry.data.specs ?? [];
   date={entry.data.date}
   sources={entry.data.sources}
   images={entry.data.images}
+  imagesHeading={entry.data.imagesHeading}
 >
   {specs.length > 0 && (
     <dl class="spec-grid">
@@ -36,4 +38,5 @@ const specs = entry.data.specs ?? [];
   <article class="article">
     <Content />
   </article>
+  <PageIssues href={`/items/${entry.id}`} />
 </BaseLayout>

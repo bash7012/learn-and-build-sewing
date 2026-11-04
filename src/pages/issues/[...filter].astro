@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import IssuesLog from '../../components/IssuesLog.astro';
+import { issueFilterPaths, parseIssueFilter } from '../../lib/issues';
+
+export async function getStaticPaths() {
+  const issues = await getCollection('issues');
+  return issueFilterPaths(issues).map((filter) => ({
+    params: { filter },
+    props: { filter },
+  }));
+}
+
+interface Props {
+  filter: string;
+}
+
+const { filter } = Astro.props;
+const issues = await getCollection('issues');
+const parsed = parseIssueFilter(filter);
+---
+
+<BaseLayout title="Issues" kicker="Log" wide>
+  <IssuesLog issues={issues} filter={parsed} />
+</BaseLayout>

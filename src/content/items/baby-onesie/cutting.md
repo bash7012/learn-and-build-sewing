@@ -3,12 +3,14 @@ title: Cutting
 date: 2026-08-16
 status: draft
 order: 2
+images:
+  - src: /images/stock/lead-cutting.jpg
+    alt: "Placeholder: dressmaking shears beside folded corduroy on a cutting table"
 sources:
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 ---
 
-Applies to both the [self-drafted](/items/baby-onesie/self-drafted) and [graded pattern](/items/baby-onesie/graded-pattern) branches. Fabric notes live on [Fabric choice](/items/baby-onesie/fabric-choice).
+These sewing steps are the same whether you [traced a garment](/items/baby-onesie/self-drafted) or [graded a store-bought pattern](/items/baby-onesie/graded-pattern). Fabric notes live on [Fabric choice](/items/baby-onesie/fabric-choice).
 
 ## Grain, nap, and layout
 

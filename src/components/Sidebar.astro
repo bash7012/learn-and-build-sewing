@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { SITE_TITLE, buildNav, isCurrentPath } from '../lib/nav';
+import { SITE_TITLE, buildNav, isCurrentPath, ISSUES_HREF, isIssuesPath } from '../lib/nav';
 
 interface Props {
   currentPath: string;
@@ -81,6 +81,20 @@ const nav = buildNav(
             )}
           </li>
         ))}
+      </ul>
+    </section>
+    <section class="nav-group">
+      <h2 class="nav-group-title">Log</h2>
+      <ul class="nav-list">
+        <li>
+          <a
+            class="nav-link"
+            href={ISSUES_HREF}
+            aria-current={isIssuesPath(currentPath) ? 'page' : undefined}
+          >
+            Issues
+          </a>
+        </li>
       </ul>
     </section>
   </nav>

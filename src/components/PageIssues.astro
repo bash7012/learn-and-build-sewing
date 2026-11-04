@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import { ISSUE_KIND_LABELS, ISSUES_HREF, issuesForHref } from '../lib/issues';
+
+interface Props {
+  href: string;
+}
+
+const { href } = Astro.props;
+const related = issuesForHref(await getCollection('issues'), href);
+---
+
+{related.length > 0 && (
+  <section class="page-issues" aria-label="Issues from this page">
+    <h2>Issues from this page</h2>
+    <p>
+      {related.length === 1 ? 'One problem' : `${related.length} problems`} I
+      hit here, with the fix. See the{' '}
+      <a href={ISSUES_HREF}>full issues log</a> for every project.
+    </p>
+    <ul class="page-issues-list">
+      {related.map((issue) => (
+        <li>
+          <p class="issue-title">{issue.data.title}</p>
+          <p class="issue-tags">
+            <span class="issue-kind">{ISSUE_KIND_LABELS[issue.data.kind]}</span>
+            <span class={`status status-${issue.data.status}`}>
+              {issue.data.status}
+            </span>
+          </p>
+          <p class="page-issue-fix">{issue.data.fix}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

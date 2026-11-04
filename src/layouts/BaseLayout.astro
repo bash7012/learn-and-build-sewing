@@ -11,8 +11,12 @@ interface Props {
   date?: Date;
   sources?: string[];
   images?: { src: string; alt: string }[];
+  /** Gallery heading; when set, all images go in the gallery (no lead crop). */
+  imagesHeading?: string;
   /** `landing` drops the page header and lets the page run edge to edge. */
   variant?: 'page' | 'landing';
+  /** Wider header and content for tables and logs. */
+  wide?: boolean;
 }
 
 const {
@@ -22,10 +26,19 @@ const {
   date,
   sources = [],
   images = [],
+  imagesHeading,
   variant = 'page',
+  wide = false,
 } = Astro.props;
 
 const isLanding = variant === 'landing';
+const mainClass = [
+  'main',
+  isLanding && 'main-landing',
+  wide && 'main-wide',
+]
+  .filter(Boolean)
+  .join(' ');
 
 const pageTitle = title === SITE_TITLE ? title : `${title} — ${SITE_TITLE}`;
 const formattedDate = date
@@ -35,6 +48,18 @@ const formattedDate = date
       year: 'numeric',
     })
   : undefined;
+
+const useGalleryOnly = Boolean(imagesHeading);
+const leadImage =
+  !isLanding && !useGalleryOnly && images.length > 0 ? images[0] : undefined;
+const galleryImages = !isLanding
+  ? useGalleryOnly
+    ? images
+    : images.length > 1
+      ? images.slice(1)
+      : []
+  : [];
+const galleryTitle = imagesHeading ?? 'Photos';
 ---
 
 <!doctype html>
@@ -52,7 +77,7 @@ const formattedDate = date
       <input id="nav-toggle" class="nav-toggle" type="checkbox" />
       <label class="nav-toggle-label" for="nav-toggle">Menu</label>
       <Sidebar currentPath={Astro.url.pathname} />
-      <main id="main" class={isLanding ? 'main main-landing' : 'main'}>
+      <main id="main" class={mainClass}>
         {!isLanding && (
           <header class="page-header">
             {kicker && <p class="page-kicker">{kicker}</p>}
@@ -67,17 +92,23 @@ const formattedDate = date
             )}
           </header>
         )}
+        {leadImage && (
+          <figure class="lead-image">
+            <img src={leadImage.src} alt={leadImage.alt} />
+          </figure>
+        )}
         <slot />
-        {images.length > 0 ? (
-          <section class="images-block" aria-label="Photos">
-            <h2>Photos</h2>
+        {galleryImages.length > 0 ? (
+          <section class="images-block" aria-label={galleryTitle}>
+            <h2>{galleryTitle}</h2>
             <div class="image-grid">
-              {images.map((image) => (
+              {galleryImages.map((image) => (
                 <img src={image.src} alt={image.alt} />
               ))}
             </div>
           </section>
         ) : (
+          !leadImage &&
           status && (
             <p class="note">Photos will appear here when this step is documented.</p>
           )

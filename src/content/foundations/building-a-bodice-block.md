@@ -3,12 +3,14 @@ title: Building a Bodice Block
 date: 2026-08-16
 status: draft
 order: 2
+images:
+  - src: /images/stock/lead-drafting.jpg
+    alt: "Placeholder: garment sketches on tracing paper on a wooden desk"
 sources:
   - "Winifred Aldrich, Metric Pattern Cutting for Children's Wear and Babywear"
-images: []
 ---
 
-Notes from the table while I draft a basic children's bodice block from measurements — not a store-bought pattern. I'm sharing them so you can follow along and build your own kids' wardrobes the same way. Expect the first paper version to be wrong. The goal is a fitted block you can keep coming back to.
+Notes from the table while I draft a basic children's bodice block from measurements — not a store-bought pattern. I'm sharing them so you can follow along and build your own kids' casual wardrobes the same way. Expect the first paper version to be wrong. The goal is a fitted block you can keep coming back to.
 
 I'm following Aldrich on this site. The steps below are a rough outline — swap in what you actually do once you've drafted it.
 

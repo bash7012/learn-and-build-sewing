@@ -1,16 +1,20 @@
 ---
 title: Construction
 date: 2026-08-16
-status: draft
+status: in-progress
 order: 6
+images:
+  - src: /images/stock/lead-construction.jpg
+    alt: "Placeholder: a sewing machine with fabric under the presser foot on a wooden table"
 sources:
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 ---
 
-Applies to both the [self-drafted](/items/baby-onesie/self-drafted) and [graded pattern](/items/baby-onesie/graded-pattern) branches.
+These sewing steps are the same whether you [traced a garment](/items/baby-onesie/self-drafted) or [graded a store-bought pattern](/items/baby-onesie/graded-pattern).
 
 Binding details stay on [Binding](/items/baby-onesie/binding). Here is the order for sewing the onesie together.
+
+A first wearable was sewn on 2026-08-23 on a sewing machine only (the serger was in repair). Method notes below; construction photos for this page are still to come.
 
 ## Assembly order
 
@@ -24,7 +28,7 @@ Checklist for documenting the sew:
 
 ### Working sequence
 
-*Typical onesie sewing checklist — refine after the first sew. Closure style may differ by branch.*
+*Typical onesie sewing checklist — refine after the first sew. Closure style may differ depending on which pattern you started from.*
 
 - [ ] Finish neck edges with bands or bindings (see Binding for method detail)
 - [ ] Set sleeves if the pattern uses them
@@ -35,16 +39,17 @@ Checklist for documenting the sew:
 
 ## Closures and finishes
 
-- [ ] Decide snaps, envelope neck, placket, or another closure
+This wearable used snaps. Mark positions from the centre after the binding is on — a bound crotch curve can shift the edge. Space the outer snaps equally. Close the garment as it will be worn and transfer the matching halves from that overlap, not from a flat measurement.
+
 - [ ] Note how closures are reinforced
 - [ ] Note any finish that belongs on Binding instead of here
-- [ ] Record what was actually used after the first sew
 
 ## Final notes
 
-- [ ] What to change on the next onesie
-- [ ] Which branch's pattern was more reliable ([Self-drafted](/items/baby-onesie/self-drafted) or [Graded pattern](/items/baby-onesie/graded-pattern))
-- [ ] After the first real sew: replace the temporary sequence above
+Next time: check neckline fit before fashion fabric; get binding wrap and join alignment right (see [Binding](/items/baby-onesie/binding)); mark snaps only after the bound curve; keep pins away from the serger feed dogs and knife.
+
+- [ ] Which pattern was more reliable ([Self-drafted](/items/baby-onesie/self-drafted) or [Graded pattern](/items/baby-onesie/graded-pattern))
+- [ ] Replace the temporary sequence above with the order actually used
 
 ## Photo log
 

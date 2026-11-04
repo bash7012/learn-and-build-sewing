@@ -3,12 +3,14 @@ title: Fabric Choice
 date: 2026-08-16
 status: draft
 order: 1
+images:
+  - src: /images/stock/lead-fabric.jpg
+    alt: "Placeholder: soft folds of beige woven fabric in warm natural light"
 sources:
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 ---
 
-Applies to both the [self-drafted](/items/baby-onesie/self-drafted) and [graded pattern](/items/baby-onesie/graded-pattern) branches.
+These sewing steps are the same whether you [traced a garment](/items/baby-onesie/self-drafted) or [graded a store-bought pattern](/items/baby-onesie/graded-pattern).
 
 Baby wear has to stretch and then come back. A onesie that bags out at the knee or neck after one wash is a failed fabric choice, even if the pattern was right.
 

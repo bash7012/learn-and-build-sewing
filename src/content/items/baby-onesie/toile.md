@@ -3,13 +3,15 @@ title: Toile
 date: 2026-08-16
 status: draft
 order: 3
+images:
+  - src: /images/stock/lead-toile.jpg
+    alt: "Placeholder: white toile garment on a beige dress form in a light studio"
 sources:
   - "Winifred Aldrich, Metric Pattern Cutting for Children's Wear and Babywear"
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 ---
 
-Applies to both the [self-drafted](/items/baby-onesie/self-drafted) and [graded pattern](/items/baby-onesie/graded-pattern) branches.
+These sewing steps are the same whether you [traced a garment](/items/baby-onesie/self-drafted) or [graded a store-bought pattern](/items/baby-onesie/graded-pattern).
 
 Make a toile before cutting the good cotton-nylon. For a baby onesie the toile still has to stretch; a stiff muslin will lie about the fit.
 

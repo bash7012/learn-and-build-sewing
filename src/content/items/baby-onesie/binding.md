@@ -3,12 +3,14 @@ title: Binding
 date: 2026-08-16
 status: draft
 order: 5
+images:
+  - src: /images/stock/lead-binding.jpg
+    alt: "Placeholder: close-up of sheer fabric panels finished with narrow stitched edges"
 sources:
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 ---
 
-Applies to both the [self-drafted](/items/baby-onesie/self-drafted) and [graded pattern](/items/baby-onesie/graded-pattern) branches.
+These sewing steps are the same whether you [traced a garment](/items/baby-onesie/self-drafted) or [graded a store-bought pattern](/items/baby-onesie/graded-pattern).
 
 A onesie is mostly edge finishes. Collect the binding methods worth trying, then pick a default so the neckline is not reinvented every time.
 
@@ -31,6 +33,12 @@ Why this suits baby wear (confirm or revise after sampling):
 - [ ] Both faces look finished
 - [ ] Holds a knit edge
 - [ ] Sample on scrap, then write the steps that actually worked under this heading
+
+### Checks from the first wearable
+
+- Wrap until the first joining stitch is hidden all the way around. Press and check the wrap from both sides before securing the second pass.
+- On a crotch or other U-curve, recheck symmetry after wrapping — binding can pull a cut curve off-centre.
+- When two bound edges meet, keep the stitch line a consistent distance from the fold so the join lands in the middle of both binding ends.
 
 ## Method: single-fold binding
 

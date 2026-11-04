@@ -9,6 +9,8 @@ const items = await getCollection('items');
 const nav = buildNav(foundations, items);
 
 const foundationCopy: Record<string, string> = {
+  'tracing-clothes-that-fit':
+    'The fastest shortcut to wearable garments: trace clothes that already fit.',
   'taking-measurements':
     'A way to get numbers you can trust before any later page.',
   'building-a-bodice-block':
@@ -18,6 +20,8 @@ const foundationCopy: Record<string, string> = {
 };
 
 const itemCopy: Record<string, string> = {
+  'kids-pyjamas':
+    'Shortcut path: traced from existing pyjamas and iterated over four batches into a daily staple.',
   'baby-onesie':
     'The first full garment: two ways to get a pattern, then one shared path to sew it.',
 };
@@ -30,22 +34,25 @@ function firstImage(
 }
 
 const foundationFallbacks: Record<string, { src: string; alt: string }> = {
+  'tracing-clothes-that-fit': {
+    src: '/images/stock/paper-pattern-pieces.jpg',
+    alt: 'Placeholder: overlapping paper sewing pattern pieces hanging together',
+  },
   'taking-measurements': {
-    src: '/images/stock/sewing-table.jpg',
-    alt: 'Placeholder: a sewing machine beside folded fabric on a work table',
+    src: '/images/stock/measuring-tape-fabric.jpg',
+    alt: 'Placeholder: measuring tape, thread, and shears on a dark wooden table',
   },
   'building-a-bodice-block': {
-    src: '/images/stock/sewing-machine-action.jpg',
-    alt: 'Placeholder: hands guiding patterned fabric through a sewing machine',
+    src: '/images/stock/paper-pattern-pieces.jpg',
+    alt: 'Placeholder: overlapping paper sewing pattern pieces hanging together',
   },
   'using-the-block': {
-    src: '/images/stock/sewing-orange-fabric.jpg',
-    alt: 'Placeholder: orange fabric under a sewing-machine presser foot',
+    src: '/images/stock/pattern-on-fabric.jpg',
+    alt: 'Placeholder: folded fabric stacks with dressmaking shears on a table',
   },
 };
 
 const start = nav.foundations[0];
-const firstItem = nav.items[0];
 ---
 
 <BaseLayout title={SITE_TITLE} variant="landing">
@@ -61,17 +68,13 @@ const firstItem = nav.items[0];
       <p class="hero-kicker">A practical guide</p>
       <h1 class="hero-title">{SITE_TITLE}</h1>
       <p class="hero-lead">
-        How to draft, grade, and sew kids' clothes — starting at baby sizes and
-        building toward a full wardrobe.
+        Draft, grade, and sew kids' casual wear — starting at baby sizes
+        and building toward an everyday wardrobe.
       </p>
       <p class="hero-actions">
+        <a class="button" href="/foundations/tracing-clothes-that-fit">Trace clothes that fit</a>
         {start && (
-          <a class="button" href={start.href}>Start with measurements</a>
-        )}
-        {firstItem?.href && (
-          <a class="button button-quiet" href={firstItem.href}>
-            Follow the {firstItem.title.toLowerCase()}
-          </a>
+          <a class="button button-quiet" href={start.href}>Start with measurements</a>
         )}
       </p>
     </div>
@@ -83,13 +86,53 @@ const firstItem = nav.items[0];
     </h2>
     <p class="statement-text">
       I'm going on a journey, and I'd like to take you along with me. I'll
-      document how it goes as I learn — and teach — how to sew a full wardrobe
-      for my kids — enough items to make up a closet, one garment at a time,
-      plus the skills to draft from scratch, build more designs off the basics,
-      and design your own. I've decided to tackle it all — all the things I
-      didn't realise were separate skills: drafting blocks and pattern making,
-      fitting and altering, and sewing and designing.
+      document how it goes as I learn — and teach — how to sew a casual
+      wardrobe for my kids: the everyday pieces that fill a closet, one garment
+      at a time, plus the skills to draft from scratch, build more designs off
+      the basics, and design your own. At this stage that means play clothes,
+      basics, and soft everyday wear — not formal or occasion dressing. I've
+      decided to tackle it all — all the things I didn't realise were separate
+      skills: drafting blocks and pattern making, fitting and altering, and
+      sewing and designing. Problems I hit along the way, which project they
+      showed up on, and what I changed, live in an{' '}
+      <a href="/issues">issues log</a>.
     </p>
+  </section>
+
+  <section class="wardrobe-flow" aria-labelledby="flow-heading">
+    <h2 class="section-title" id="flow-heading">The paths</h2>
+    <p class="section-sub">
+      Two ways into the wardrobe: a quick shortcut tracing clothes that already
+      fit straight into wearable makes, and a ten-stage study path moving from
+      body measurements and blocks through to custom design.
+    </p>
+    <figure class="wardrobe-flow-figure">
+      <img
+        src="/images/diagrams/kids-wardrobe-flow.svg"
+        alt="Flowchart showing two paths: a shortcut branch from essentials through tracing existing clothes directly to cut and construct, and the 10-stage proper study path from measurements, bodice blocks, closet plan, self-drafting or commercial pattern alteration, toiles, fit and alter, cut and construct, and custom design."
+        width="740"
+        height="1060"
+      />
+      <figcaption class="wardrobe-flow-caption">
+        Start with the shortcut to get clothes on your kids right away, then
+        follow the proper path as you need custom blocks and deeper fit mastery.
+      </figcaption>
+    </figure>
+    <ol class="wardrobe-flow-list">
+      <li><a href="#foundations-heading">Essentials</a></li>
+      <li><a href="/foundations/tracing-clothes-that-fit">Shortcut: Trace Existing Clothes</a></li>
+      <li><a href="/foundations/taking-measurements">1. Measurements</a></li>
+      <li><a href="/foundations/building-a-bodice-block">2. Bodice Blocks</a></li>
+      <li><a href="#items-heading">3. Closet Plan</a></li>
+      <li><a href="/items/baby-onesie/self-drafted">4. Draft from Block</a></li>
+      <li>
+        <a href="/items/baby-onesie/graded-pattern">5. Use Patterns &amp; Alter size</a>
+      </li>
+      <li><a href="/items/baby-onesie/toile">6. Create Toiles</a></li>
+      <li><a href="/items/baby-onesie/fitting">7. Fit &amp; Alter</a></li>
+      <li><a href="/items/baby-onesie/construction">8. Cut &amp; Construct</a></li>
+      <li><a href="/foundations/using-the-block">9. Design your own items</a></li>
+    </ol>
   </section>
 
   <section class="references" aria-labelledby="references-heading">
@@ -155,9 +198,9 @@ const firstItem = nav.items[0];
   <img
     class="band-image"
     src="/images/stock/sewing-machine-action.jpg"
-    alt="Hands guiding patterned fabric through a sewing machine"
+    alt="Thread spools stacked on a sewing machine against a dark background"
     width="1600"
-    height="1067"
+    height="1000"
     loading="lazy"
   />
 
@@ -184,7 +227,7 @@ const firstItem = nav.items[0];
   <section class="catalog" aria-labelledby="items-heading">
     <h2 class="section-title" id="items-heading">Items</h2>
     <p class="section-sub">
-      One garment at a time, from measurements through to a finished seam.
+      Real garments: from shortcut traced makes through to measurement-drafted pieces.
     </p>
     {nav.items.map((item) => {
       const entry = items.find((candidate) => candidate.id === item.slug);
@@ -196,8 +239,8 @@ const firstItem = nav.items[0];
               <img src={photo.src} alt={photo.alt} loading="lazy" />
             ) : (
               <img
-                src="/images/stock/sewing-orange-fabric.jpg"
-                alt="Placeholder: orange fabric under a sewing-machine presser foot"
+                src="/images/stock/baby-onesie-bench.jpg"
+                alt="Placeholder: a cream knitted baby onesie and booties on a wooden bench"
                 width="1600"
                 height="2400"
                 loading="lazy"
@@ -218,7 +261,7 @@ const firstItem = nav.items[0];
             )}
             {item.branches.length > 0 && (
               <div class="feature-list">
-                <p class="feature-list-label">Two pattern branches</p>
+                <p class="feature-list-label">Two ways to get a pattern</p>
                 <ul>
                   {item.branches.map((link) => (
                     <li><a href={link.href}>{link.title}</a></li>
@@ -249,10 +292,11 @@ const firstItem = nav.items[0];
 
   <p class="landing-credit">
     The photographs on this page are temporary Pexels placeholders, not pictures
-    of finished garments from this project:
-    <a href="https://www.pexels.com/photo/a-sewing-machine-and-some-fabric-on-a-table-27949560/">Olga Volkovitskaia</a>,
-    <a href="https://www.pexels.com/photo/close-up-of-a-sewing-machine-in-action-29226693/">Sergei Starostin</a>,
-    and
-    <a href="https://www.pexels.com/photo/orange-fabric-in-sewing-machine-9850085/">Ron Lach</a>.
+    of finished garments from this project:{' '}
+    <a href="https://www.pexels.com/photo/a-sewing-machine-and-some-fabric-on-a-table-27949560/">Olga Volkovitskaia</a>{', '}
+    <a href="https://www.pexels.com/photo/a-measuring-tape-with-centimeter-details-6461399/">Pavel Danilyuk</a>{', '}
+    <a href="https://www.pexels.com/photo/sewing-patterns-on-table-in-atelier-7147455/">Michael Burrows</a>{', '}
+    <a href="https://www.pexels.com/photo/baby-clothing-on-wooden-bench-outdoors-32410090/">Alexander Mass</a>{', and '}
+    <a href="https://www.pexels.com/photo/sewing-machine-with-colorful-threads-in-studio-30315263/">Mayim Luna</a>.
   </p>
 </BaseLayout>

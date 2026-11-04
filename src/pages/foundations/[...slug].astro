@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageIssues from '../../components/PageIssues.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('foundations');
@@ -21,8 +22,10 @@ const { Content } = await render(entry);
   date={entry.data.date}
   sources={entry.data.sources}
   images={entry.data.images}
+  imagesHeading={entry.data.imagesHeading}
 >
   <article class="article">
     <Content />
   </article>
+  <PageIssues href={`/foundations/${entry.id}`} />
 </BaseLayout>

@@ -3,13 +3,15 @@ title: Fitting
 date: 2026-08-16
 status: draft
 order: 4
+images:
+  - src: /images/stock/lead-fitting.jpg
+    alt: "Placeholder: a dress form wearing a white muslin beside a garment sketch"
 sources:
   - "Winifred Aldrich, Metric Pattern Cutting for Children's Wear and Babywear"
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 ---
 
-Applies to both the [self-drafted](/items/baby-onesie/self-drafted) and [graded pattern](/items/baby-onesie/graded-pattern) branches. Start from the [toile](/items/baby-onesie/toile).
+These sewing steps are the same whether you [traced a garment](/items/baby-onesie/self-drafted) or [graded a store-bought pattern](/items/baby-onesie/graded-pattern). Start from the [toile](/items/baby-onesie/toile).
 
 ## Fit checklist
 
@@ -22,6 +24,8 @@ At rest and in motion:
 - [ ] Leg
 - [ ] Dressing over the head or with a placket
 - [ ] Note anything that pulls, gapes, or twists
+
+On the first wearable (2026-08-23), the neckline was not a perfect fit. Next time: treat the neckline as a fit checkpoint — compare the pattern opening to the child’s head and shoulder on a toile or before cutting fashion fabric, and watch that binding applied under tension does not tighten the opening.
 
 ## Diapering and movement
 
@@ -39,7 +43,7 @@ At rest and in motion:
 
 ## What carries back to the pattern
 
-Transfer changes to **both** branches so the next size or the next onesie is not a fresh guess:
+Transfer changes to **both** patterns so the next size or the next onesie is not a fresh guess:
 
 - [ ] Update [Self-drafted](/items/baby-onesie/self-drafted)
 - [ ] Update [Graded pattern](/items/baby-onesie/graded-pattern)

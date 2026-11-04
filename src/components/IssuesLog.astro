@@ -1,0 +1,142 @@
+---
+import type { IssueEntry, IssueFilter } from '../lib/issues';
+import {
+  ISSUE_KIND_LABELS,
+  filterIssues,
+  issueFilterHref,
+  uniqueKinds,
+  uniqueProjects,
+} from '../lib/issues';
+
+interface Props {
+  issues: IssueEntry[];
+  filter?: IssueFilter;
+}
+
+const { issues, filter = {} } = Astro.props;
+const projects = uniqueProjects(issues);
+const kinds = uniqueKinds(issues);
+const rows = filterIssues(issues, filter);
+const activeProjectLabel = projects.find(
+  (project) => project.slug === filter.project,
+)?.label;
+const activeKindLabel = filter.kind
+  ? ISSUE_KIND_LABELS[filter.kind as keyof typeof ISSUE_KIND_LABELS]
+  : undefined;
+---
+
+<div class="issues-log">
+  <p class="issues-intro">
+    Problems I actually hit while drafting and sewing: which project they showed
+    up on, and what I changed. This table only lists issues that have already
+    happened — not guesses from the remaining checklists. Filter by project for
+    Baby Onesie, Kids' pyjamas, Eldest t-shirt, or Baby dress.
+  </p>
+
+  <div class="issue-filters">
+    <div class="issue-filter-group" role="group" aria-label="Filter by project">
+      <p class="issue-filter-label">Project</p>
+      <ul class="issue-filter-list">
+        <li>
+          <a
+            class="issue-filter-chip"
+            href={issueFilterHref({ kind: filter.kind })}
+            aria-current={!filter.project ? 'true' : undefined}
+          >
+            All
+          </a>
+        </li>
+        {projects.map((project) => (
+          <li>
+            <a
+              class="issue-filter-chip"
+              href={issueFilterHref({
+                project: project.slug,
+                kind: filter.kind,
+              })}
+              aria-current={filter.project === project.slug ? 'true' : undefined}
+            >
+              {project.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div class="issue-filter-group" role="group" aria-label="Filter by kind">
+      <p class="issue-filter-label">Kind</p>
+      <ul class="issue-filter-list">
+        <li>
+          <a
+            class="issue-filter-chip"
+            href={issueFilterHref({ project: filter.project })}
+            aria-current={!filter.kind ? 'true' : undefined}
+          >
+            All
+          </a>
+        </li>
+        {kinds.map((kind) => (
+          <li>
+            <a
+              class="issue-filter-chip"
+              href={issueFilterHref({ project: filter.project, kind })}
+              aria-current={filter.kind === kind ? 'true' : undefined}
+            >
+              {ISSUE_KIND_LABELS[kind]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+
+  {rows.length === 0 ? (
+    <p class="note">
+      No issues recorded{activeProjectLabel ? ` for ${activeProjectLabel}` : ''}
+      {activeKindLabel
+        ? `${activeProjectLabel ? ' in' : ' for'} ${activeKindLabel.toLowerCase()}`
+        : ''}
+      yet.
+    </p>
+  ) : (
+    <div class="issues-table-wrap">
+      <table class="issues-table">
+        <caption>
+          {rows.length} {rows.length === 1 ? 'issue' : 'issues'}
+          {activeProjectLabel ? ` on ${activeProjectLabel}` : ''}
+          {activeKindLabel ? `, ${activeKindLabel.toLowerCase()}` : ''}
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Issue</th>
+            <th scope="col">Project</th>
+            <th scope="col">Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((issue) => (
+            <tr>
+              <td data-label="Issue">
+                <p class="issue-title">{issue.data.title}</p>
+                <p class="issue-tags">
+                  <span class="issue-kind">{ISSUE_KIND_LABELS[issue.data.kind]}</span>
+                  <span class={`status status-${issue.data.status}`}>
+                    {issue.data.status}
+                  </span>
+                </p>
+              </td>
+              <td data-label="Project">
+                <a href={issue.data.projectHref}>{issue.data.project}</a>
+                {issue.data.step && issue.data.stepHref && (
+                  <p class="issue-step">
+                    <a href={issue.data.stepHref}>{issue.data.step}</a>
+                  </p>
+                )}
+              </td>
+              <td data-label="Fix">{issue.data.fix}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+</div>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 1060" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">Building a kids' wardrobe from scratch — shortcut and proper paths</title>
+  <desc id="flow-desc">Two ways to begin: a quick shortcut tracing clothes that already fit straight into cut and construct, and a comprehensive 10-stage study path moving from essentials and measurements through blocks, closet plan, toiles, fitting, and custom design.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 z" fill="#556246" />
+    </marker>
+    <marker id="arrow-subtle" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 z" fill="#7a846b" />
+    </marker>
+  </defs>
+  <rect width="740" height="1060" fill="#f7f4ee" />
+
+  <!-- 1 Essentials -->
+  <rect x="240" y="28" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="28" width="4" height="56" fill="#556246" />
+  <rect x="256" y="40" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="61" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">1</text>
+  <text x="296" y="62" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Essentials</text>
+
+  <!-- Proper path down to 2 -->
+  <line x1="400" y1="84" x2="400" y2="120" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+  <text x="408" y="106" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" letter-spacing="0.05em">PROPER PATH</text>
+
+  <!-- Shortcut branch off Essentials -->
+  <path d="M240 56 L120 56 L120 120" fill="none" stroke="#7a846b" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#arrow-subtle)" />
+  <text x="120" y="44" text-anchor="middle" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" letter-spacing="0.06em">SHORTCUT START</text>
+
+  <!-- Shortcut node: Trace existing clothes -->
+  <rect x="20" y="120" width="200" height="84" rx="3" fill="#edf2e6" stroke="#c8d4be" stroke-dasharray="3 2" />
+  <rect x="20" y="120" width="4" height="84" fill="#7a846b" />
+  <text x="120" y="145" text-anchor="middle" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="15" font-weight="bold">Trace Existing</text>
+  <text x="120" y="165" text-anchor="middle" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="15" font-weight="bold">Clothes</text>
+  <text x="120" y="188" text-anchor="middle" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">fast wearable start</text>
+
+  <!-- Shortcut bypass down to 9 Cut & Construct -->
+  <path d="M120 204 L120 780 L240 780" fill="none" stroke="#7a846b" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#arrow-subtle)" />
+  <text x="114" y="490" text-anchor="end" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" letter-spacing="0.05em" transform="rotate(-90 114 490)">SEW &amp; LEARN FIT ON THE GO</text>
+
+  <!-- 2 Measurements -->
+  <rect x="240" y="120" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="120" width="4" height="56" fill="#556246" />
+  <rect x="256" y="132" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="153" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">2</text>
+  <text x="296" y="154" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Measurements</text>
+  <line x1="400" y1="176" x2="400" y2="212" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  <!-- 3 Bodice Blocks -->
+  <rect x="240" y="212" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="212" width="4" height="56" fill="#556246" />
+  <rect x="256" y="224" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="245" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">3</text>
+  <text x="296" y="246" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Bodice Blocks</text>
+  <line x1="400" y1="268" x2="400" y2="304" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  <!-- 4 Closet Plan -->
+  <rect x="240" y="304" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="304" width="4" height="56" fill="#556246" />
+  <rect x="256" y="316" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="337" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">4</text>
+  <text x="296" y="338" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Closet Plan</text>
+  <text x="400" y="382" text-anchor="middle" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" letter-spacing="0.08em">ONE PATH PER GARMENT</text>
+
+  <!-- Fork from 4 -->
+  <path d="M400 360 L400 400 L283 400 L283 424" fill="none" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+  <path d="M400 360 L400 400 L517 400 L517 424" fill="none" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  <!-- 5 Draft from Block -->
+  <rect x="180" y="428" width="206" height="68" rx="3" fill="#e8eedc" stroke="#ddd8cc" />
+  <rect x="180" y="428" width="4" height="68" fill="#556246" />
+  <rect x="194" y="446" width="24" height="32" rx="2" fill="#fffcf7" />
+  <text x="206" y="467" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">5</text>
+  <text x="228" y="458" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="15">Draft from</text>
+  <text x="228" y="478" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="15">Block</text>
+
+  <text x="400" y="468" text-anchor="middle" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">or</text>
+
+  <!-- 6 Use Patterns -->
+  <rect x="414" y="428" width="206" height="68" rx="3" fill="#e8eedc" stroke="#ddd8cc" />
+  <rect x="414" y="428" width="4" height="68" fill="#556246" />
+  <rect x="428" y="440" width="24" height="32" rx="2" fill="#fffcf7" />
+  <text x="440" y="461" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">6</text>
+  <text x="460" y="456" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="15">Use Patterns</text>
+  <text x="460" y="476" fill="#585c54" font-family="Georgia, Palatino, serif" font-size="13">&amp; alter size</text>
+
+  <!-- Rejoin to 7 -->
+  <path d="M283 496 L283 528 L400 528 L400 552" fill="none" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+  <path d="M517 496 L517 528 L400 528" fill="none" stroke="#556246" stroke-width="1.25" />
+
+  <!-- 7 Create Toiles -->
+  <rect x="240" y="556" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="556" width="4" height="56" fill="#556246" />
+  <rect x="256" y="568" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="589" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">7</text>
+  <text x="296" y="590" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Create Toiles</text>
+  <line x1="400" y1="612" x2="400" y2="648" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  <!-- 8 Fit & Alter -->
+  <rect x="240" y="648" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="648" width="4" height="56" fill="#556246" />
+  <rect x="256" y="660" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="681" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">8</text>
+  <text x="296" y="682" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Fit &amp; Alter</text>
+  <line x1="400" y1="704" x2="400" y2="752" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  <!-- Fit loop back to toiles -->
+  <path d="M240 676 L180 676 L180 584 L240 584" fill="none" stroke="#556246" stroke-width="1.25" stroke-dasharray="5 4" marker-end="url(#arrow)" />
+  <text x="174" y="630" text-anchor="end" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">still off</text>
+
+  <!-- 9 Cut & Construct -->
+  <rect x="240" y="752" width="320" height="56" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="752" width="4" height="56" fill="#556246" />
+  <rect x="256" y="764" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="785" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">9</text>
+  <text x="296" y="786" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Cut &amp; Construct</text>
+  <line x1="400" y1="808" x2="400" y2="844" stroke="#556246" stroke-width="1.25" marker-end="url(#arrow)" />
+
+  <!-- 10 Design your own items -->
+  <rect x="240" y="844" width="320" height="68" rx="3" fill="#fffcf7" stroke="#ddd8cc" />
+  <rect x="240" y="844" width="4" height="68" fill="#556246" />
+  <rect x="256" y="862" width="28" height="32" rx="2" fill="#e8eedc" />
+  <text x="270" y="883" text-anchor="middle" fill="#556246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">10</text>
+  <text x="296" y="874" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">Design your</text>
+  <text x="296" y="894" fill="#2c2a26" font-family="Georgia, Palatino, serif" font-size="17">own items</text>
+
+  <!-- Next cycle back to closet plan -->
+  <path d="M560 878 L680 878 L680 332 L560 332" fill="none" stroke="#556246" stroke-width="1.25" stroke-dasharray="5 4" marker-end="url(#arrow)" />
+  <text x="686" y="600" fill="#585c54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" transform="rotate(90 686 600)">next cycle</text>
+</svg>

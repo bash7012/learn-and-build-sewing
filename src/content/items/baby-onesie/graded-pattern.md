@@ -3,14 +3,16 @@ title: Graded Pattern
 date: 2026-08-16
 status: draft
 order: 2
+images:
+  - src: /images/stock/lead-graded-pattern.jpg
+    alt: "Placeholder: measuring and marking fabric with a ruler and pencil while resizing a pattern"
 sources:
   - "Winifred Aldrich, Metric Pattern Cutting for Children's Wear and Babywear"
-images: []
 ---
 
-This branch starts from a store-bought pattern. Take measurements, see where the child sits on the size chart, and grade between sizes instead of picking the nearest printed size and hoping.
+Start from a store-bought pattern. Take measurements, see where the child sits on the size chart, and grade between sizes instead of picking the nearest printed size and hoping.
 
-The parallel branch is [Self-drafted](/items/baby-onesie/self-drafted).
+If you would rather trace something that already fits, that is [Self-drafted](/items/baby-onesie/self-drafted).
 
 ## The store-bought pattern
 
@@ -46,7 +48,7 @@ Fill this in after you have the pattern in hand — do not invent a pattern name
 
 ## Next: shared construction
 
-Both branches use the same sewing pages from here:
+Once the pattern is on paper, the sewing steps are the same:
 
 - [Fabric choice](/items/baby-onesie/fabric-choice)
 - [Cutting](/items/baby-onesie/cutting)

@@ -1,12 +1,14 @@
 ---
 title: Baby Onesie
 date: 2026-08-16
-status: draft
+status: in-progress
 order: 0
+images:
+  - src: /images/stock/lead-onesie-overview.jpg
+    alt: "Placeholder: cream knitted baby onesie and booties on a wooden bench outdoors"
 sources:
   - "Winifred Aldrich, Metric Pattern Cutting for Children's Wear and Babywear"
   - "Reader's Digest Complete Guide to Sewing"
-images: []
 specs:
   - label: Sizes
     value: Baby
@@ -22,14 +24,16 @@ This is the first full item: one garment, two ways to get a pattern, then one sh
 
 This is not a polished onesie tutorial. Use it to learn how a baby garment is drafted, graded, cut, fitted, bound, and sewn — and to write the method down while it is still taking shape.
 
-## Two pattern branches
+A first wearable was sewn on 2026-08-23; problems from that sew are in the [issues log](/issues/project/baby-onesie).
 
-Run these in parallel so you can see where they agree and where they fight each other.
+## Two ways to get a pattern
+
+Run these side by side so you can see where they agree and where they fight each other.
 
 - [Self-drafted](/items/baby-onesie/self-drafted) — measurements compared against a pattern traced from an outfit that already fits.
 - [Graded pattern](/items/baby-onesie/graded-pattern) — measurements compared against a store-bought pattern, then graded between sizes.
 
-Both branches are supposed to land on the same body. If they do not, that is the lesson.
+Both patterns are supposed to land on the same body. If they do not, that is the lesson.
 
 ## Shared construction
 
@@ -54,7 +58,7 @@ Once either pattern is on paper, the sewing steps are the same:
 ## Photo log
 
 - [ ] One progress shot from each shared construction step, when it exists
-- [ ] Side-by-side of both pattern branches on paper
+- [ ] Side-by-side of both patterns on paper
 
 ## Sources
 
