@@ -1,6 +1,7 @@
 ---
 import '../styles/tokens.css';
 import '../styles/global.css';
+import Analytics from '@vercel/analytics/astro';
 import Sidebar from '../components/Sidebar.astro';
 import { SITE_TITLE } from '../lib/nav';
 
@@ -94,5 +95,6 @@ const formattedDate = date
         )}
       </main>
     </div>
+    <Analytics />
   </body>
 </html>
