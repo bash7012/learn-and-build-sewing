@@ -14,6 +14,7 @@ interface Props {
   images?: { src: string; alt: string }[];
   /** `landing` drops the page header and lets the page run edge to edge. */
   variant?: 'page' | 'landing';
+  noindex?: boolean;
 }
 
 const {
@@ -24,6 +25,7 @@ const {
   sources = [],
   images = [],
   variant = 'page',
+  noindex = false,
 } = Astro.props;
 
 const isLanding = variant === 'landing';
@@ -46,6 +48,7 @@ const formattedDate = date
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
+    {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -95,6 +98,12 @@ const formattedDate = date
         )}
       </main>
     </div>
+    <script>
+      import { isOptedOut } from '../lib/stats-opt-out';
+
+      // Must run before <Analytics />, which reads this hook once at startup.
+      window.webAnalyticsBeforeSend = (event) => (isOptedOut() ? null : event);
+    </script>
     <Analytics />
   </body>
 </html>
