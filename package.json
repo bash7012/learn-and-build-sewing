@@ -20,6 +20,7 @@
     "verify": "astro check && astro build && node scripts/audit-links.mjs && node scripts/audit-images.mjs && node scripts/audit-tokens.mjs && node scripts/audit-a11y.mjs && node scripts/audit-home-references.mjs && npm audit --audit-level=high"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "astro": "^7.2.2"
   },
   "devDependencies": {

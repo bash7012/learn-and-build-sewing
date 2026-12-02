@@ -14,6 +14,10 @@ A personal static site for documenting a self-taught path through children's pat
 
 Vercel runs `npm run verify` on every deploy. Pushing `main` deploys Production after that verify passes; treat a Ready Production deploy as shipped.
 
+## Stats
+
+Page views, referrers, and visitor countries are collected by Vercel Web Analytics. View them in the Vercel dashboard under the project's Analytics tab. Web Analytics must be enabled there once for collection to start.
+
 ## Content
 
 - `src/content/foundations/` — measurements, bodice block, using the block

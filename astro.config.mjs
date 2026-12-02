@@ -12,4 +12,11 @@ const site =
 export default defineConfig({
   site,
   output: 'static',
+  vite: {
+    build: {
+      // The CSP in vercel.json blocks inline scripts, so the analytics
+      // loader has to ship as a same-origin file instead of being inlined.
+      assetsInlineLimit: 0,
+    },
+  },
 });
