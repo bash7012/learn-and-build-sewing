@@ -12,19 +12,51 @@
       background: #f7f4ee;
     }
     .cover {
+      position: relative;
       width: 1600px;
       height: 900px;
-      background: #f7f4ee;
       color: #2c2a26;
       display: grid;
       grid-template-columns: 1fr 1.05fr;
       font-family: Inter, "Liberation Sans", ui-sans-serif, system-ui, sans-serif;
+      background:
+        radial-gradient(90% 80% at 28% 42%, #fffcf7 0%, transparent 55%),
+        linear-gradient(90deg, #ebe6dc 0%, #f7f4ee 16%, #f7f4ee 78%, #ebe6dc 100%);
+      overflow: hidden;
+    }
+    .cover::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 48%;
+      background:
+        linear-gradient(90deg, rgba(85, 98, 70, 0.035), transparent 24%, transparent 76%, rgba(85, 98, 70, 0.035)),
+        linear-gradient(180deg, #d9d1c2 0%, #e4ddd0 8%, #ebe4d6 30%, #e2dacb 70%, #d4cbb8 100%);
+      clip-path: polygon(0 20%, 100% 6%, 100% 100%, 0 100%);
+      box-shadow: inset 0 16px 24px rgba(44, 42, 38, 0.05);
+      z-index: 0;
+    }
+    .cover::after {
+      content: "";
+      position: absolute;
+      left: -3%;
+      right: -3%;
+      bottom: calc(48% - 8px);
+      height: 3px;
+      background: linear-gradient(90deg, transparent, rgba(44, 42, 38, 0.16) 14%, rgba(44, 42, 38, 0.2) 50%, rgba(44, 42, 38, 0.16) 86%, transparent);
+      transform: rotate(-1.2deg);
+      z-index: 0;
+      pointer-events: none;
     }
     .band {
+      position: relative;
+      z-index: 1;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 72px 56px 72px 88px;
+      padding: 72px 56px 140px 88px;
     }
     .kicker {
       font-size: 18px;
@@ -59,17 +91,34 @@
       border: 0;
     }
     .photo {
+      position: relative;
+      z-index: 1;
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       justify-content: center;
-      padding: 48px 64px 48px 24px;
+      padding: 48px 64px 72px 24px;
       min-width: 0;
     }
+    .photo::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 84px;
+      width: 680px;
+      height: 42px;
+      transform: translateX(-48%);
+      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.2) 0%, rgba(44, 42, 38, 0.07) 45%, transparent 72%);
+      filter: blur(5px);
+      z-index: 0;
+    }
     .photo img {
+      position: relative;
+      z-index: 1;
       max-width: 100%;
       max-height: 100%;
       object-fit: contain;
       display: block;
+      filter: drop-shadow(0 14px 18px rgba(44, 42, 38, 0.15));
     }
   </style>
 </head>
@@ -82,7 +131,7 @@
       <hr class="rule" />
     </header>
     <div class="photo">
-      <img src="books-cleaned.png" alt="" width="820" height="556" />
+      <img src="books-cutout.png" alt="" width="820" height="556" />
     </div>
   </article>
 </body>
