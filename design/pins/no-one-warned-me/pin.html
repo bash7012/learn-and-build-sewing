@@ -34,9 +34,9 @@
     }
     .band {
       position: relative;
-      z-index: 1;
+      z-index: 2;
       flex: 0 0 auto;
-      padding: 96px 80px 20px;
+      padding: 96px 80px 12px;
       text-align: center;
     }
     .kicker {
@@ -80,29 +80,41 @@
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      padding: 8px 48px 110px;
+      padding: 8px 36px 100px;
       min-height: 0;
     }
     .photo::before {
       content: "";
       position: absolute;
       left: 50%;
-      bottom: 118px;
-      width: 740px;
+      bottom: 108px;
+      width: 820px;
       height: 56px;
       transform: translateX(-50%);
-      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.18) 0%, rgba(44, 42, 38, 0.06) 48%, transparent 74%);
+      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.16) 0%, rgba(44, 42, 38, 0.05) 48%, transparent 74%);
       filter: blur(7px);
       z-index: 0;
     }
-    .photo img {
-      position: relative;
+    .machine {
+      position: absolute;
+      right: -40px;
+      bottom: 120px;
+      width: 720px;
+      height: auto;
       z-index: 1;
-      max-width: 90%;
-      max-height: 100%;
+      opacity: 0.9;
+      filter: drop-shadow(0 20px 24px rgba(44, 42, 38, 0.15));
+    }
+    .books {
+      position: relative;
+      z-index: 2;
+      max-width: 68%;
+      max-height: 78%;
       object-fit: contain;
       display: block;
       filter: drop-shadow(0 16px 20px rgba(44, 42, 38, 0.14));
+      margin-right: 240px;
+      margin-bottom: 8px;
     }
   </style>
 </head>
@@ -115,7 +127,8 @@
       <hr class="rule" />
     </header>
     <div class="photo">
-      <img src="books-cutout.png" alt="" width="900" height="610" />
+      <img class="machine" src="sewing-machine.png" alt="" />
+      <img class="books" src="books-cutout.png" alt="" width="900" height="610" />
     </div>
   </article>
 </body>
