@@ -17,7 +17,7 @@
       height: 900px;
       color: #2c2a26;
       display: grid;
-      grid-template-columns: 0.95fr 1.15fr;
+      grid-template-columns: 0.9fr 1.2fr;
       font-family: Inter, "Liberation Sans", ui-sans-serif, system-ui, sans-serif;
       background: #f4f1ed url("backdrop-article.jpg") center / cover no-repeat;
       overflow: hidden;
@@ -28,7 +28,7 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 72px 40px 160px 96px;
+      padding: 72px 32px 140px 88px;
     }
     .kicker {
       font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
@@ -41,7 +41,7 @@
     }
     .headline {
       font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
-      font-size: 76px;
+      font-size: 74px;
       line-height: 1.08;
       font-weight: 700;
       letter-spacing: -0.02em;
@@ -51,7 +51,7 @@
     }
     .deck {
       font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
-      font-size: 27px;
+      font-size: 26px;
       line-height: 1.4;
       color: #585c54;
       max-width: 18ch;
@@ -67,43 +67,37 @@
     .photo {
       position: relative;
       z-index: 1;
-      display: flex;
-      align-items: flex-end;
-      justify-content: flex-end;
-      padding: 40px 56px 72px 8px;
       min-width: 0;
     }
     .photo::before {
       content: "";
       position: absolute;
-      right: 120px;
-      bottom: 84px;
-      width: 760px;
+      left: 8%;
+      right: 6%;
+      bottom: 78px;
       height: 48px;
-      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.15) 0%, rgba(44, 42, 38, 0.05) 48%, transparent 74%);
+      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.16) 0%, rgba(44, 42, 38, 0.05) 48%, transparent 74%);
       filter: blur(6px);
       z-index: 0;
     }
     .machine {
       position: absolute;
-      right: -30px;
-      bottom: 70px;
-      width: 680px;
+      right: 20px;
+      bottom: 78px;
+      width: 480px;
       height: auto;
       z-index: 1;
-      opacity: 0.9;
-      filter: drop-shadow(0 18px 22px rgba(44, 42, 38, 0.15));
+      opacity: 1;
+      filter: drop-shadow(0 16px 20px rgba(44, 42, 38, 0.22));
     }
     .books {
-      position: relative;
+      position: absolute;
+      left: 8px;
+      bottom: 72px;
+      width: 440px;
+      height: auto;
       z-index: 2;
-      max-width: 58%;
-      max-height: 74%;
-      object-fit: contain;
-      display: block;
-      margin-right: 280px;
-      margin-bottom: 6px;
-      filter: drop-shadow(0 14px 18px rgba(44, 42, 38, 0.13));
+      filter: drop-shadow(0 14px 18px rgba(44, 42, 38, 0.16));
     }
   </style>
 </head>
@@ -117,7 +111,7 @@
     </header>
     <div class="photo">
       <img class="machine" src="sewing-machine.png" alt="" />
-      <img class="books" src="books-cutout.png" alt="" width="820" height="556" />
+      <img class="books" src="books-cutout.png" alt="" />
     </div>
   </article>
 </body>
