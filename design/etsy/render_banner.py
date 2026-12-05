@@ -2,7 +2,8 @@
 
 Big banner is 1600×400. Mini banner is 1600×213.
 The center mark is the Substack tee, with the paper knocked out.
-Side photographs are the flat-lays in sources/.
+Side photographs are the sewing flat-lays in sources/: the real
+quarterly inserts, with a tape, scissors, thread, and pins.
 
 Playfair Display and Inter are included under the SIL Open Font License.
 See fonts/OFL-Playfair.txt and fonts/OFL-Inter.txt.
@@ -87,17 +88,17 @@ def main():
     big = render(
         1600, 400,
         left_focus=(0.46, 0.48),
-        right_focus=(0.68, 0.58),
-        right_zoom=1.18,
+        right_focus=(0.58, 0.46),
+        right_zoom=1.08,
         name_px=108, sub_px=26, logo_h=124,
         gap_logo=26, gap_name=38, gap_sub=14,
         name_em=0.145, sub_em=0.34,
     )
     mini = render(
         1600, 213,
-        left_focus=(0.48, 0.46),
-        right_focus=(0.66, 0.55),
-        right_zoom=1.15,
+        left_focus=(0.48, 0.42),
+        right_focus=(0.55, 0.40),
+        right_zoom=1.05,
         name_px=72, sub_px=22, logo_h=86,
         gap_logo=14, gap_name=18, gap_sub=8,
         name_em=0.12, sub_em=0.26,
