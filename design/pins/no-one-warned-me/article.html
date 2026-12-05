@@ -9,7 +9,7 @@
       width: 1600px;
       height: 900px;
       overflow: hidden;
-      background: #f7f4ee;
+      background: #f4f1ed;
     }
     .cover {
       position: relative;
@@ -17,38 +17,10 @@
       height: 900px;
       color: #2c2a26;
       display: grid;
-      grid-template-columns: 1fr 1.05fr;
+      grid-template-columns: 1fr 1.08fr;
       font-family: Inter, "Liberation Sans", ui-sans-serif, system-ui, sans-serif;
-      background:
-        radial-gradient(90% 80% at 28% 42%, #fffcf7 0%, transparent 55%),
-        linear-gradient(90deg, #ebe6dc 0%, #f7f4ee 16%, #f7f4ee 78%, #ebe6dc 100%);
+      background: #f4f1ed url("backdrop-article.jpg") center / cover no-repeat;
       overflow: hidden;
-    }
-    .cover::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 48%;
-      background:
-        linear-gradient(90deg, rgba(85, 98, 70, 0.035), transparent 24%, transparent 76%, rgba(85, 98, 70, 0.035)),
-        linear-gradient(180deg, #d9d1c2 0%, #e4ddd0 8%, #ebe4d6 30%, #e2dacb 70%, #d4cbb8 100%);
-      clip-path: polygon(0 20%, 100% 6%, 100% 100%, 0 100%);
-      box-shadow: inset 0 16px 24px rgba(44, 42, 38, 0.05);
-      z-index: 0;
-    }
-    .cover::after {
-      content: "";
-      position: absolute;
-      left: -3%;
-      right: -3%;
-      bottom: calc(48% - 8px);
-      height: 3px;
-      background: linear-gradient(90deg, transparent, rgba(44, 42, 38, 0.16) 14%, rgba(44, 42, 38, 0.2) 50%, rgba(44, 42, 38, 0.16) 86%, transparent);
-      transform: rotate(-1.2deg);
-      z-index: 0;
-      pointer-events: none;
     }
     .band {
       position: relative;
@@ -56,39 +28,41 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 72px 56px 140px 88px;
+      padding: 72px 48px 160px 96px;
     }
     .kicker {
-      font-size: 18px;
-      letter-spacing: 0.28em;
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 20px;
+      letter-spacing: 0.34em;
       text-transform: uppercase;
-      color: #556246;
-      font-weight: 500;
+      color: #2c2a26;
+      font-weight: 700;
       margin-bottom: 22px;
     }
     .headline {
       font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
-      font-size: 78px;
+      font-size: 76px;
       line-height: 1.08;
       font-weight: 700;
       letter-spacing: -0.02em;
       color: #2c2a26;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       max-width: 11ch;
     }
     .deck {
       font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
-      font-size: 28px;
+      font-size: 27px;
       line-height: 1.4;
       color: #585c54;
       max-width: 18ch;
     }
     .rule {
-      width: 64px;
-      height: 3px;
-      background: #556246;
+      width: 52px;
+      height: 2px;
+      background: #2c2a26;
       margin: 28px 0 0;
       border: 0;
+      opacity: 0.55;
     }
     .photo {
       position: relative;
@@ -96,19 +70,19 @@
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      padding: 48px 64px 72px 24px;
+      padding: 40px 72px 80px 16px;
       min-width: 0;
     }
     .photo::before {
       content: "";
       position: absolute;
       left: 50%;
-      bottom: 84px;
-      width: 680px;
-      height: 42px;
+      bottom: 90px;
+      width: 700px;
+      height: 48px;
       transform: translateX(-48%);
-      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.2) 0%, rgba(44, 42, 38, 0.07) 45%, transparent 72%);
-      filter: blur(5px);
+      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.16) 0%, rgba(44, 42, 38, 0.05) 48%, transparent 74%);
+      filter: blur(6px);
       z-index: 0;
     }
     .photo img {
@@ -118,7 +92,7 @@
       max-height: 100%;
       object-fit: contain;
       display: block;
-      filter: drop-shadow(0 14px 18px rgba(44, 42, 38, 0.15));
+      filter: drop-shadow(0 14px 18px rgba(44, 42, 38, 0.13));
     }
   </style>
 </head>

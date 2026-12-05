@@ -16,7 +16,7 @@ https://tinycloth.substack.com/p/no-one-warned-me
 
 ## Alt text
 
-Stack of four sewing and pattern books on a pale table against a warm paper wall, with the headline “No one warned me” and the line “Sewing clothes that fit is four skills, not one.”
+Stack of four sewing and pattern books on a linen-covered table against a soft cream wall, with the headline “No one warned me” and the line “Sewing clothes that fit is four skills, not one.”
 
 ## Substack cover
 
