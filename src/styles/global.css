@@ -285,6 +285,14 @@ a:hover {
   color: var(--color-on-accent);
 }
 
+button.button {
+  cursor: pointer;
+}
+
+.button[hidden] {
+  display: none;
+}
+
 .button-quiet {
   background: transparent;
   border-color: var(--color-text);

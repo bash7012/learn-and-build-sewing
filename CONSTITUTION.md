@@ -48,6 +48,7 @@ These rules define done-right for this site. Every line is something a script or
 ## Ship surface
 
 - Vercel Web Analytics is the chosen analytics: cookieless page-view counts, loaded from this site’s own domain. No other analytics or extra client JavaScript until deliberately chosen.
+- `/stats-opt-out/` lets a browser leave itself out of the count. The choice lives only in that browser, and the page is not linked from the site and is marked `noindex`.
 - Client JavaScript ships as same-origin files, never inline; the Content-Security-Policy in `vercel.json` blocks inline scripts.
 - No secrets in git.
 

@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Stats opt-out" noindex>
+  <article class="article">
+    <p>
+      This site counts page views with Vercel Web Analytics, which uses no
+      cookies. If you would rather this browser was left out of the count,
+      switch it off here.
+    </p>
+    <p>
+      The choice is saved in this browser only. Repeat it on each device you
+      use, and again if you clear this site’s data.
+    </p>
+    <p id="stats-status" class="note" role="status">
+      Turn on JavaScript to change this setting.
+    </p>
+    <button id="stats-toggle" class="button" type="button" hidden></button>
+    <script>
+      import { isOptedOut, setOptedOut } from '../lib/stats-opt-out';
+
+      const status = document.getElementById('stats-status');
+      const toggle = document.getElementById('stats-toggle');
+
+      function show() {
+        if (!status || !toggle) return;
+        const optedOut = isOptedOut();
+        status.textContent = optedOut
+          ? 'Visits from this browser are not counted.'
+          : 'Visits from this browser are counted.';
+        toggle.textContent = optedOut
+          ? 'Count this browser again'
+          : 'Stop counting this browser';
+        toggle.hidden = false;
+      }
+
+      toggle?.addEventListener('click', () => {
+        if (setOptedOut(!isOptedOut())) {
+          show();
+        } else if (status) {
+          status.textContent =
+            'This browser would not save the setting, so its visits are still counted.';
+        }
+      });
+
+      show();
+    </script>
+  </article>
+</BaseLayout>
