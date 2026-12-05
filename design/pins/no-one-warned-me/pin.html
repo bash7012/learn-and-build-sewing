@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>No one warned me — Pinterest pin</title>
+  <style>
+    @font-face {
+      font-family: "Noto Serif";
+      src: local("Noto Serif"), local("NotoSerif");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "Noto Serif";
+      src: local("Noto Serif Bold"), local("NotoSerif-Bold");
+      font-weight: 700;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1000px;
+      height: 1500px;
+      overflow: hidden;
+      background: #f4f1ed;
+    }
+    .pin {
+      position: relative;
+      width: 1000px;
+      height: 1500px;
+      color: #2c2a26;
+      display: flex;
+      flex-direction: column;
+      font-family: Inter, "Liberation Sans", ui-sans-serif, system-ui, sans-serif;
+      background: #f4f1ed url("backdrop-pin.jpg") center / cover no-repeat;
+      overflow: hidden;
+    }
+    .band {
+      position: relative;
+      z-index: 2;
+      flex: 0 0 auto;
+      padding: 88px 72px 8px;
+      text-align: center;
+    }
+    .kicker {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 24px;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: #2c2a26;
+      font-weight: 700;
+      margin-bottom: 28px;
+    }
+    .headline {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 84px;
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #2c2a26;
+      margin-bottom: 24px;
+    }
+    .deck {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 30px;
+      line-height: 1.4;
+      color: #585c54;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .rule {
+      width: 56px;
+      height: 2px;
+      background: #2c2a26;
+      margin: 30px auto 0;
+      border: 0;
+      opacity: 0.55;
+    }
+    .photo {
+      position: relative;
+      z-index: 1;
+      flex: 1 1 auto;
+      min-height: 0;
+      padding: 12px 40px 92px;
+    }
+    .photo::before {
+      content: "";
+      position: absolute;
+      left: 8%;
+      right: 8%;
+      bottom: 100px;
+      height: 52px;
+      background: radial-gradient(ellipse at center, rgba(44, 42, 38, 0.16) 0%, rgba(44, 42, 38, 0.05) 48%, transparent 74%);
+      filter: blur(7px);
+      z-index: 0;
+    }
+    .machine {
+      position: absolute;
+      right: 24px;
+      bottom: 118px;
+      width: 520px;
+      height: auto;
+      z-index: 1;
+      opacity: 1;
+      filter: drop-shadow(0 18px 22px rgba(44, 42, 38, 0.22));
+    }
+    .books {
+      position: absolute;
+      left: 36px;
+      bottom: 108px;
+      width: 560px;
+      height: auto;
+      z-index: 2;
+      filter: drop-shadow(0 16px 20px rgba(44, 42, 38, 0.16));
+    }
+  </style>
+</head>
+<body>
+  <article class="pin">
+    <header class="band">
+      <p class="kicker">tiny cloth</p>
+      <h1 class="headline">No one warned me</h1>
+      <p class="deck">Sewing clothes that fit is four skills, not one.</p>
+      <hr class="rule" />
+    </header>
+    <div class="photo">
+      <img class="machine" src="sewing-machine.png" alt="" />
+      <img class="books" src="books-cutout.png" alt="" />
+    </div>
+  </article>
+</body>
+</html>

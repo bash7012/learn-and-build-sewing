@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>No one warned me — Substack cover</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1600px;
+      height: 900px;
+      overflow: hidden;
+      background: #f4f1ed;
+    }
+    .cover {
+      position: relative;
+      width: 1600px;
+      height: 900px;
+      color: #2c2a26;
+      display: grid;
+      grid-template-columns: 0.9fr 1.2fr;
+      font-family: Inter, "Liberation Sans", ui-sans-serif, system-ui, sans-serif;
+      background: #f4f1ed url("backdrop-article.jpg") center / cover no-repeat;
+      overflow: hidden;
+    }
+    .band {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 72px 32px 140px 88px;
+    }
+    .kicker {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 20px;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: #2c2a26;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+    .headline {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 74px;
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #2c2a26;
+      margin-bottom: 22px;
+      max-width: 11ch;
+    }
+    .deck {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 26px;
+      line-height: 1.4;
+      color: #585c54;
+      max-width: 18ch;
+    }
+    .photo {
+      position: relative;
+      z-index: 1;
+      min-width: 0;
+    }
+    .machine {
+      position: absolute;
+      right: 20px;
+      bottom: 78px;
+      width: 480px;
+      height: auto;
+      z-index: 1;
+      opacity: 1;
+      filter: drop-shadow(0 16px 20px rgba(44, 42, 38, 0.22));
+    }
+    .books {
+      position: absolute;
+      left: 8px;
+      bottom: 72px;
+      width: 440px;
+      height: auto;
+      z-index: 2;
+      filter: drop-shadow(0 14px 18px rgba(44, 42, 38, 0.16));
+    }
+  </style>
+</head>
+<body>
+  <article class="cover">
+    <header class="band">
+      <p class="kicker">tiny cloth</p>
+      <h1 class="headline">No one warned me</h1>
+      <p class="deck">Sewing clothes that fit is four skills, not one.</p>
+    </header>
+    <div class="photo">
+      <img class="machine" src="sewing-machine.png" alt="" />
+      <img class="books" src="books-cutout.png" alt="" />
+    </div>
+  </article>
+</body>
+</html>
