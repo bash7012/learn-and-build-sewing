@@ -1,6 +1,7 @@
 """Compose the Tiny Cloth Etsy shop banners.
 
-Big banner is 1600×400. Mini banner is 1600×213.
+Big banner is 3360×840, the size Etsy’s seller handbook asks for
+so the header stays sharp on a large screen. Mini banner is 1600×213.
 The center mark is the Substack tee, with the paper knocked out.
 Side photographs are the sewing flat-lays in sources/: the real
 quarterly inserts, with a tape, scissors, thread, and pins.
@@ -50,8 +51,14 @@ def load_logo():
     return logo.crop(logo.getbbox())
 
 
-def render(width, height, left_focus, right_focus, right_zoom, name_px, sub_px, logo_h, gap_logo, gap_name, gap_sub, name_em, sub_em):
-    W, H = width * SCALE, height * SCALE
+def render(width, height, left_focus, right_focus, right_zoom, name_px, sub_px, logo_h, gap_logo, gap_name, gap_sub, name_em, sub_em, supersample=None):
+    # Pixel sizes above are tuned for a 3200-wide canvas (2× a 1600 banner).
+    sample = SCALE if supersample is None else supersample
+    fit = (width / 1600.0) * (sample / SCALE)
+    def px(n):
+        return max(1, round(n * fit))
+
+    W, H = width * sample, height * sample
     left_w = round(W * LEFT_F)
     right_x = round(W * RIGHT_F)
     canvas = Image.new("RGB", (W, H), CREAM)
@@ -60,6 +67,8 @@ def render(width, height, left_focus, right_focus, right_zoom, name_px, sub_px, 
     canvas.paste(cover(left, left_w, H, left_focus, 1.05), (0, 0))
     canvas.paste(cover(right, W - right_x, H, right_focus, right_zoom), (right_x, 0))
 
+    name_px, sub_px = px(name_px), px(sub_px)
+    logo_h, gap_logo, gap_name, gap_sub = px(logo_h), px(gap_logo), px(gap_name), px(gap_sub)
     draw = ImageDraw.Draw(canvas)
     serif = ImageFont.truetype(str(SERIF), name_px)
     sans = ImageFont.truetype(str(SANS), sub_px)
@@ -81,12 +90,15 @@ def render(width, height, left_focus, right_focus, right_zoom, name_px, sub_px, 
         tracked(draw, line, sans, cx, y - sans.getbbox("H")[1], sub_em * sub_px, INK)
         y += sub_cap + gap_sub
 
+    if (W, H) == (width, height):
+        return canvas
     return canvas.resize((width, height), Image.Resampling.LANCZOS)
 
 
 def main():
     big = render(
-        1600, 400,
+        3360, 840,
+        supersample=1,
         left_focus=(0.46, 0.48),
         right_focus=(0.58, 0.46),
         right_zoom=1.08,
