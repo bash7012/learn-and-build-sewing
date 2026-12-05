@@ -20,4 +20,4 @@ Charcoal sewing machine and a stack of four sewing and pattern books on a linen-
 
 ## Substack cover
 
-Use `article.png` as the post image in Substack (1600×900).
+Use `article.jpg` as the post image in Substack (3200×1800 high-res JPG). `article.png` is the 1600×900 preview.
