@@ -27,3 +27,6 @@ pnpm-debug.log*
 # local tooling / Vercel link
 .tools/
 .vercel/
+
+# local Substack drafts (request, draft, ledger, stage reports)
+drafts/
