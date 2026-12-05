@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>No one warned me — Pinterest pin</title>
+  <style>
+    @font-face {
+      font-family: "Noto Serif";
+      src: local("Noto Serif"), local("NotoSerif");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "Noto Serif";
+      src: local("Noto Serif Bold"), local("NotoSerif-Bold");
+      font-weight: 700;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1000px;
+      height: 1500px;
+      overflow: hidden;
+      background: #f7f4ee;
+    }
+    .pin {
+      width: 1000px;
+      height: 1500px;
+      background: #f7f4ee;
+      color: #2c2a26;
+      display: flex;
+      flex-direction: column;
+      font-family: Inter, "Liberation Sans", ui-sans-serif, system-ui, sans-serif;
+    }
+    .band {
+      flex: 0 0 auto;
+      padding: 88px 72px 40px;
+      text-align: center;
+    }
+    .kicker {
+      font-size: 22px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #556246;
+      font-weight: 500;
+      margin-bottom: 28px;
+    }
+    .headline {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 92px;
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #2c2a26;
+      margin-bottom: 28px;
+    }
+    .deck {
+      font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+      font-size: 34px;
+      line-height: 1.35;
+      color: #585c54;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .rule {
+      width: 72px;
+      height: 3px;
+      background: #556246;
+      margin: 36px auto 0;
+      border: 0;
+    }
+    .photo {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 48px 72px;
+      min-height: 0;
+    }
+    .photo img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <article class="pin">
+    <header class="band">
+      <p class="kicker">tiny cloth</p>
+      <h1 class="headline">No one warned me</h1>
+      <p class="deck">Sewing clothes that fit is four skills, not one.</p>
+      <hr class="rule" />
+    </header>
+    <div class="photo">
+      <img src="books-cleaned.png" alt="" width="900" height="610" />
+    </div>
+  </article>
+</body>
+</html>
