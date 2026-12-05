@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>tiny cloth mini banner</title>
+  <style>
+    @font-face {
+      font-family: "Banner Serif";
+      src: url("file:///usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Banner Sans";
+      src: url("file:///usr/share/fonts/truetype/macos/Inter-Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-style: normal;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1600px;
+      height: 213px;
+      overflow: hidden;
+      background: #f3f0ea;
+    }
+    .banner {
+      width: 1600px;
+      height: 213px;
+      background: #f3f0ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lockup {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .mark {
+      width: 150px;
+      height: auto;
+      display: block;
+      flex: 0 0 auto;
+    }
+    .name {
+      font-family: "Banner Serif", "Noto Serif", Georgia, serif;
+      font-size: 52px;
+      font-weight: 400;
+      color: #231f1c;
+      letter-spacing: 0.02em;
+      line-height: 1;
+    }
+    .sep {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #231f1c;
+      flex: 0 0 auto;
+      margin: 0 4px;
+    }
+    .tag {
+      font-family: "Banner Sans", Inter, system-ui, sans-serif;
+      font-size: 24px;
+      font-weight: 500;
+      color: #231f1c;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <div class="lockup">
+      <img class="mark" src="tinycloth-mark-cropped.png" alt="" width="150" height="99" />
+      <div class="name">tiny cloth</div>
+      <div class="sep" aria-hidden="true"></div>
+      <div class="tag">A5 sewing planner inserts</div>
+    </div>
+  </div>
+</body>
+</html>

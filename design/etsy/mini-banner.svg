@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="213" viewBox="0 0 1600 213" role="img" aria-labelledby="title desc">
+  <title id="title">tiny cloth — Etsy mini shop banner</title>
+  <desc id="desc">Warm paper mini banner with the Tiny Cloth tee mark, the name tiny cloth, and the line A5 sewing planner inserts. Preferred export size: 1600×213 px JPG, solid #f3f0ea background.</desc>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .name {
+        font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+        font-size: 52px;
+        font-weight: 400;
+        fill: #231f1c;
+        letter-spacing: 0.02em;
+      }
+      .tag {
+        font-family: Inter, "Liberation Sans", system-ui, sans-serif;
+        font-size: 24px;
+        font-weight: 500;
+        fill: #231f1c;
+        letter-spacing: 0.01em;
+      }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="213" fill="#f3f0ea"/>
+  <!-- Single-row lockup, vertically centered (matches render-mini.html) -->
+  <g transform="translate(800 106.5)">
+    <image
+      href="tinycloth-mark-cropped.png"
+      xlink:href="tinycloth-mark-cropped.png"
+      x="-390"
+      y="-49.5"
+      width="150"
+      height="99"
+      preserveAspectRatio="xMidYMid meet"
+    />
+    <text class="name" x="-210" y="12" text-anchor="start">tiny cloth</text>
+    <circle cx="90" cy="2" r="3.5" fill="#231f1c"/>
+    <text class="tag" x="110" y="12" text-anchor="start">A5 sewing planner inserts</text>
+  </g>
+</svg>
