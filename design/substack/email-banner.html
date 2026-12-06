@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>tiny cloth email banner</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1100px;
+        height: 220px;
+        overflow: hidden;
+        background: #f7f4ee;
+      }
+      .banner {
+        width: 1100px;
+        height: 220px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+        background: #f7f4ee;
+        color: #2c2a26;
+      }
+      .rule {
+        width: 780px;
+        height: 1px;
+        background: #ddd8cc;
+        flex-shrink: 0;
+      }
+      .kicker {
+        margin: 14px 0 8px;
+        color: #585c54;
+        font-family: "Liberation Sans", "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+        font-size: 36px;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        text-indent: 0.18em;
+      }
+      .wordmark {
+        margin: 0 0 6px;
+        color: #556246;
+        font-family: "Liberation Serif", "Noto Serif", Georgia, "Times New Roman", serif;
+        font-size: 58px;
+        font-weight: 600;
+        line-height: 1;
+        letter-spacing: 0.01em;
+      }
+      .tagline {
+        margin: 0 0 14px;
+        color: #585c54;
+        font-family: "Liberation Serif", "Noto Serif", Georgia, "Times New Roman", serif;
+        font-size: 32px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 1.15;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <div class="rule" aria-hidden="true"></div>
+      <p class="kicker">A sewing journal</p>
+      <p class="wordmark">tiny cloth</p>
+      <p class="tagline">notes, patterns, and lessons</p>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+  </body>
+</html>

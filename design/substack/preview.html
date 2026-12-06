@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tiny cloth — Substack email preview</title>
+    <style>
+      :root {
+        --paper: #f7f4ee;
+        --elevated: #fffcf7;
+        --text: #2c2a26;
+        --muted: #585c54;
+        --border: #ddd8cc;
+        --accent: #556246;
+        --dark: #1a1917;
+        --font-body: "Liberation Serif", "Noto Serif", Georgia, "Times New Roman", serif;
+        --font-ui: "Liberation Sans", "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 2rem 1.25rem 4rem;
+        background: #ebe6dc;
+        color: var(--text);
+        font-family: var(--font-body);
+        line-height: 1.55;
+      }
+
+      h1 {
+        max-width: 52rem;
+        margin: 0 auto 0.4rem;
+        font-size: 1.5rem;
+        font-weight: 600;
+      }
+
+      .intro {
+        max-width: 52rem;
+        margin: 0 auto 2rem;
+        color: var(--muted);
+        font-family: var(--font-ui);
+        font-size: 0.9rem;
+      }
+
+      .panel {
+        max-width: 52rem;
+        margin: 0 auto 2.5rem;
+        padding: 1.25rem 1.25rem 1.5rem;
+        background: var(--elevated);
+        border: 1px solid var(--border);
+        border-radius: 0.35rem;
+      }
+
+      .panel h2 {
+        margin: 0 0 0.35rem;
+        color: var(--muted);
+        font-family: var(--font-ui);
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .panel p.note {
+        margin: 0 0 1rem;
+        color: var(--muted);
+        font-family: var(--font-ui);
+        font-size: 0.8rem;
+      }
+
+      .email {
+        background: #fff;
+        border: 1px solid var(--border);
+      }
+
+      .email.dark-ground {
+        background: var(--dark);
+        border-color: #333;
+      }
+
+      .email.narrow {
+        max-width: 370px;
+        margin-inline: auto;
+      }
+
+      .email img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .email-body {
+        padding: 1.25rem 1.35rem 1.5rem;
+        background: #fff;
+        color: var(--text);
+      }
+
+      .email.dark-ground .email-body {
+        background: #fff;
+      }
+
+      .header-line {
+        margin: 0 0 1rem;
+        padding-bottom: 0.85rem;
+        border-bottom: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.98rem;
+        font-style: italic;
+      }
+
+      .post-title {
+        margin: 0 0 0.65rem;
+        font-size: 1.45rem;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+
+      .post-meta {
+        margin: 0 0 1.1rem;
+        color: var(--muted);
+        font-family: var(--font-ui);
+        font-size: 0.75rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .post-body {
+        margin: 0 0 1.5rem;
+        font-size: 1.02rem;
+      }
+
+      .footer-block {
+        margin: 0;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .footer-block a {
+        color: var(--accent);
+      }
+
+      .unsub {
+        margin: 0.85rem 0 0;
+        color: #8a857a;
+        font-family: var(--font-ui);
+        font-size: 0.72rem;
+      }
+
+      .assets {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .assets figure {
+        margin: 0;
+        padding: 0.75rem;
+        background: var(--paper);
+        border: 1px solid var(--border);
+      }
+
+      .assets img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+
+      .assets figcaption {
+        margin-top: 0.55rem;
+        color: var(--muted);
+        font-family: var(--font-ui);
+        font-size: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>tiny cloth — Substack email preview</h1>
+    <p class="intro">
+      How the banner, header line, and footer will read in an email. The dark
+      panel checks that the paper-backed PNG still holds up in a dark inbox.
+    </p>
+
+    <section class="panel" aria-labelledby="narrow-heading">
+      <h2 id="narrow-heading">Email column (~370px)</h2>
+      <p class="note">Typical phone / Gmail width — type must stay readable at this scale.</p>
+      <div class="email narrow">
+        <img src="email-banner.png" width="1100" height="220" alt="tiny cloth email banner" />
+        <div class="email-body">
+          <p class="header-line">
+            Drafting, grading, and sewing kids' clothes, written as I learn.
+          </p>
+          <h3 class="post-title">Taking measurements before the first pattern</h3>
+          <p class="post-meta">Sample post · Placeholder</p>
+          <p class="post-body">
+            Post body starts here. The banner and header sit above this title in
+            every send.
+          </p>
+          <p class="footer-block">
+            The working notes — measurements, blocks, and one garment at a time —
+            are on the site:<br />
+            <a href="https://learn-and-build-sewing.vercel.app"
+              >https://learn-and-build-sewing.vercel.app</a
+            >
+          </p>
+          <p class="unsub">Unsubscribe · Mailing address (Substack adds these)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="full-heading">
+      <h2 id="full-heading">Full banner width</h2>
+      <p class="note">Native 1100×220 asset at its design size.</p>
+      <div class="email">
+        <img src="email-banner.png" width="1100" height="220" alt="tiny cloth email banner at full width" />
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="dark-heading">
+      <h2 id="dark-heading">Dark inbox ground</h2>
+      <p class="note">
+        Confirms the baked paper background keeps the olive wordmark visible.
+      </p>
+      <div class="email narrow dark-ground">
+        <img src="email-banner.png" width="1100" height="220" alt="tiny cloth email banner on dark ground" />
+        <div class="email-body">
+          <p class="header-line">
+            Drafting, grading, and sewing kids' clothes, written as I learn.
+          </p>
+          <h3 class="post-title">Taking measurements before the first pattern</h3>
+          <p class="footer-block">
+            The working notes — measurements, blocks, and one garment at a time —
+            are on the site:<br />
+            <a href="https://learn-and-build-sewing.vercel.app"
+              >https://learn-and-build-sewing.vercel.app</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="assets-heading">
+      <h2 id="assets-heading">Assets</h2>
+      <p class="note">Upload these into Substack Settings.</p>
+      <div class="assets">
+        <figure>
+          <img src="email-banner@2x.png" width="2200" height="440" alt="Retina email banner" />
+          <figcaption>email-banner@2x.png — 2200×440 (preferred upload)</figcaption>
+        </figure>
+        <figure>
+          <img src="wordmark.png" width="1344" height="256" alt="Publication wordmark" />
+          <figcaption>wordmark.png — 1344×256 for Website editor → Assets → Wordmark</figcaption>
+        </figure>
+      </div>
+    </section>
+  </body>
+</html>
