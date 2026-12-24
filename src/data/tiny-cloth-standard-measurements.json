@@ -1,0 +1,250 @@
+{
+  "name": "Tiny Cloth standard measurements",
+  "kind": "standard-size-set",
+  "note": "Typical body measurements for sewing, not finished garment sizes and not a named child's measurements. Choose a size by height first, then check chest.",
+  "units": {
+    "primary": "cm",
+    "secondary": "in",
+    "inchConversion": "centimetres divided by 2.54, rounded to the nearest quarter inch"
+  },
+  "columns": [
+    "height",
+    "chest",
+    "waist",
+    "hip",
+    "backLength",
+    "shoulder",
+    "arm",
+    "insideLeg",
+    "neck"
+  ],
+  "measurementPoints": {
+    "height": "Babies: recumbent length, crown to heel. From age 2: standing height, barefoot, floor to crown.",
+    "chest": "Around the fullest part of the chest, tape level.",
+    "waist": "Around the natural waist, usually the narrowest point. On a baby, where a waistband would sit.",
+    "hip": "Around the fullest part of the seat, tape level. Baby figures are without a nappy.",
+    "backLength": "From the prominent bone at the nape to the waist.",
+    "shoulder": "Across the back from shoulder point to shoulder point.",
+    "arm": "From shoulder point to wrist bone, arm slightly bent.",
+    "insideLeg": "From crotch to floor, or to the ankle if that is the garment length. On a baby, lying down with the leg gently straightened.",
+    "neck": "Around the base of the neck, tape sitting comfortably. Not head circumference."
+  },
+  "babyBandMidpointsMonths": {
+    "newborn": 0,
+    "0-3 months": 1.5,
+    "3-6 months": 4.5,
+    "6-9 months": 7.5,
+    "9-12 months": 10.5,
+    "12-18 months": 15,
+    "18-24 months": 21
+  },
+  "baby": [
+    {
+      "size": "newborn",
+      "label": "Newborn",
+      "ageMonths": 0,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 50, "chest": 35, "waist": 34, "hip": 35, "backLength": 12, "shoulder": 16, "arm": 14, "insideLeg": 16, "neck": 21 },
+      "in": { "height": 19.75, "chest": 13.75, "waist": 13.5, "hip": 13.75, "backLength": 4.75, "shoulder": 6.25, "arm": 5.5, "insideLeg": 6.25, "neck": 8.25 }
+    },
+    {
+      "size": "0-3-months",
+      "label": "0–3 months",
+      "ageMonths": 1.5,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 56, "chest": 39, "waist": 38, "hip": 40, "backLength": 14, "shoulder": 17, "arm": 16, "insideLeg": 18, "neck": 22.5 },
+      "in": { "height": 22, "chest": 15.25, "waist": 15, "hip": 15.75, "backLength": 5.5, "shoulder": 6.75, "arm": 6.25, "insideLeg": 7, "neck": 8.75 }
+    },
+    {
+      "size": "3-6-months",
+      "label": "3–6 months",
+      "ageMonths": 4.5,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 64, "chest": 43, "waist": 42, "hip": 44, "backLength": 15, "shoulder": 19, "arm": 18, "insideLeg": 21, "neck": 23.5 },
+      "in": { "height": 25.25, "chest": 17, "waist": 16.5, "hip": 17.25, "backLength": 6, "shoulder": 7.5, "arm": 7, "insideLeg": 8.25, "neck": 9.25 }
+    },
+    {
+      "size": "6-9-months",
+      "label": "6–9 months",
+      "ageMonths": 7.5,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 69, "chest": 46, "waist": 45, "hip": 47, "backLength": 17, "shoulder": 20, "arm": 20, "insideLeg": 23, "neck": 24 },
+      "in": { "height": 27.25, "chest": 18, "waist": 17.75, "hip": 18.5, "backLength": 6.75, "shoulder": 7.75, "arm": 7.75, "insideLeg": 9, "neck": 9.5 }
+    },
+    {
+      "size": "9-12-months",
+      "label": "9–12 months",
+      "ageMonths": 10.5,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 73, "chest": 48, "waist": 47, "hip": 49, "backLength": 18, "shoulder": 21, "arm": 21, "insideLeg": 26, "neck": 24.5 },
+      "in": { "height": 28.75, "chest": 19, "waist": 18.5, "hip": 19.25, "backLength": 7, "shoulder": 8.25, "arm": 8.25, "insideLeg": 10.25, "neck": 9.75 }
+    },
+    {
+      "size": "12-18-months",
+      "label": "12–18 months",
+      "ageMonths": 15,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 78, "chest": 50, "waist": 49, "hip": 51, "backLength": 19, "shoulder": 22, "arm": 22, "insideLeg": 29, "neck": 25 },
+      "in": { "height": 30.75, "chest": 19.75, "waist": 19.25, "hip": 20, "backLength": 7.5, "shoulder": 8.75, "arm": 8.75, "insideLeg": 11.5, "neck": 9.75 }
+    },
+    {
+      "size": "18-24-months",
+      "label": "18–24 months",
+      "ageMonths": 21,
+      "heightBasis": "recumbent-length",
+      "cm": { "height": 84, "chest": 52, "waist": 50, "hip": 53, "backLength": 20, "shoulder": 22.5, "arm": 23, "insideLeg": 32, "neck": 25.5 },
+      "in": { "height": 33, "chest": 20.5, "waist": 19.75, "hip": 20.75, "backLength": 7.75, "shoulder": 8.75, "arm": 9, "insideLeg": 12.5, "neck": 10 }
+    }
+  ],
+  "children": [
+    {
+      "size": "2-years",
+      "label": "2 years",
+      "ageYears": 2,
+      "heightBasis": "standing-height",
+      "cm": { "height": 86, "chest": 53, "waist": 51, "hip": 54, "backLength": 21, "shoulder": 23, "arm": 24, "insideLeg": 33, "neck": 26 },
+      "in": { "height": 33.75, "chest": 20.75, "waist": 20, "hip": 21.25, "backLength": 8.25, "shoulder": 9, "arm": 9.5, "insideLeg": 13, "neck": 10.25 }
+    },
+    {
+      "size": "3-years",
+      "label": "3 years",
+      "ageYears": 3,
+      "heightBasis": "standing-height",
+      "cm": { "height": 96, "chest": 56, "waist": 53, "hip": 57, "backLength": 23, "shoulder": 24, "arm": 27, "insideLeg": 37, "neck": 27 },
+      "in": { "height": 37.75, "chest": 22, "waist": 20.75, "hip": 22.5, "backLength": 9, "shoulder": 9.5, "arm": 10.75, "insideLeg": 14.5, "neck": 10.75 }
+    },
+    {
+      "size": "4-years",
+      "label": "4 years",
+      "ageYears": 4,
+      "heightBasis": "standing-height",
+      "cm": { "height": 103, "chest": 58, "waist": 54, "hip": 60, "backLength": 24, "shoulder": 25, "arm": 29, "insideLeg": 41, "neck": 27.5 },
+      "in": { "height": 40.5, "chest": 22.75, "waist": 21.25, "hip": 23.5, "backLength": 9.5, "shoulder": 9.75, "arm": 11.5, "insideLeg": 16.25, "neck": 10.75 }
+    },
+    {
+      "size": "5-years",
+      "label": "5 years",
+      "ageYears": 5,
+      "heightBasis": "standing-height",
+      "cm": { "height": 110, "chest": 60, "waist": 55, "hip": 62, "backLength": 25, "shoulder": 26, "arm": 31, "insideLeg": 45, "neck": 28 },
+      "in": { "height": 43.25, "chest": 23.5, "waist": 21.75, "hip": 24.5, "backLength": 9.75, "shoulder": 10.25, "arm": 12.25, "insideLeg": 17.75, "neck": 11 }
+    },
+    {
+      "size": "6-years",
+      "label": "6 years",
+      "ageYears": 6,
+      "heightBasis": "standing-height",
+      "cm": { "height": 116, "chest": 62, "waist": 57, "hip": 64, "backLength": 27, "shoulder": 27, "arm": 33, "insideLeg": 49, "neck": 28.5 },
+      "in": { "height": 45.75, "chest": 24.5, "waist": 22.5, "hip": 25.25, "backLength": 10.75, "shoulder": 10.75, "arm": 13, "insideLeg": 19.25, "neck": 11.25 }
+    },
+    {
+      "size": "7-years",
+      "label": "7 years",
+      "ageYears": 7,
+      "heightBasis": "standing-height",
+      "cm": { "height": 121, "chest": 65, "waist": 58, "hip": 67, "backLength": 28, "shoulder": 28, "arm": 35, "insideLeg": 52, "neck": 29 },
+      "in": { "height": 47.75, "chest": 25.5, "waist": 22.75, "hip": 26.5, "backLength": 11, "shoulder": 11, "arm": 13.75, "insideLeg": 20.5, "neck": 11.5 }
+    },
+    {
+      "size": "8-years",
+      "label": "8 years",
+      "ageYears": 8,
+      "heightBasis": "standing-height",
+      "cm": { "height": 127, "chest": 68, "waist": 60, "hip": 70, "backLength": 30, "shoulder": 29, "arm": 37, "insideLeg": 56, "neck": 30 },
+      "in": { "height": 50, "chest": 26.75, "waist": 23.5, "hip": 27.5, "backLength": 11.75, "shoulder": 11.5, "arm": 14.5, "insideLeg": 22, "neck": 11.75 }
+    },
+    {
+      "size": "9-years",
+      "label": "9 years",
+      "ageYears": 9,
+      "heightBasis": "standing-height",
+      "cm": { "height": 133, "chest": 70, "waist": 62, "hip": 73, "backLength": 31, "shoulder": 30, "arm": 39, "insideLeg": 59, "neck": 30.5 },
+      "in": { "height": 52.25, "chest": 27.5, "waist": 24.5, "hip": 28.75, "backLength": 12.25, "shoulder": 11.75, "arm": 15.25, "insideLeg": 23.25, "neck": 12 }
+    },
+    {
+      "size": "10-years",
+      "label": "10 years",
+      "ageYears": 10,
+      "heightBasis": "standing-height",
+      "cm": { "height": 138, "chest": 73, "waist": 64, "hip": 76, "backLength": 33, "shoulder": 31, "arm": 41, "insideLeg": 62, "neck": 31 },
+      "in": { "height": 54.25, "chest": 28.75, "waist": 25.25, "hip": 30, "backLength": 13, "shoulder": 12.25, "arm": 16.25, "insideLeg": 24.5, "neck": 12.25 }
+    },
+    {
+      "size": "11-years",
+      "label": "11 years",
+      "ageYears": 11,
+      "heightBasis": "standing-height",
+      "cm": { "height": 144, "chest": 76, "waist": 66, "hip": 80, "backLength": 34, "shoulder": 33, "arm": 44, "insideLeg": 65, "neck": 32 },
+      "in": { "height": 56.75, "chest": 30, "waist": 26, "hip": 31.5, "backLength": 13.5, "shoulder": 13, "arm": 17.25, "insideLeg": 25.5, "neck": 12.5 }
+    },
+    {
+      "size": "12-years",
+      "label": "12 years",
+      "ageYears": 12,
+      "heightBasis": "standing-height",
+      "cm": { "height": 150, "chest": 80, "waist": 69, "hip": 84, "backLength": 36, "shoulder": 34, "arm": 47, "insideLeg": 68, "neck": 33 },
+      "in": { "height": 59, "chest": 31.5, "waist": 27.25, "hip": 33, "backLength": 14.25, "shoulder": 13.5, "arm": 18.5, "insideLeg": 26.75, "neck": 13 }
+    },
+    {
+      "size": "13-years",
+      "label": "13 years",
+      "ageYears": 13,
+      "heightBasis": "standing-height",
+      "cm": { "height": 156, "chest": 83, "waist": 71, "hip": 87, "backLength": 37, "shoulder": 35, "arm": 50, "insideLeg": 71, "neck": 34 },
+      "in": { "height": 61.5, "chest": 32.75, "waist": 28, "hip": 34.25, "backLength": 14.5, "shoulder": 13.75, "arm": 19.75, "insideLeg": 28, "neck": 13.5 }
+    },
+    {
+      "size": "14-years",
+      "label": "14 years",
+      "ageYears": 14,
+      "heightBasis": "standing-height",
+      "cm": { "height": 162, "chest": 86, "waist": 74, "hip": 90, "backLength": 39, "shoulder": 37, "arm": 53, "insideLeg": 74, "neck": 35 },
+      "in": { "height": 63.75, "chest": 33.75, "waist": 29.25, "hip": 35.5, "backLength": 15.25, "shoulder": 14.5, "arm": 20.75, "insideLeg": 29.25, "neck": 13.75 }
+    }
+  ],
+  "fullerFigure": [
+    {
+      "ageYears": 4,
+      "label": "4 years",
+      "cm": { "chest": 66, "waist": 64, "hip": 68 },
+      "in": { "chest": 26, "waist": 25.25, "hip": 26.75 }
+    },
+    {
+      "ageYears": 6,
+      "label": "6 years",
+      "cm": { "chest": 72, "waist": 70, "hip": 74 },
+      "in": { "chest": 28.25, "waist": 27.5, "hip": 29.25 }
+    },
+    {
+      "ageYears": 8,
+      "label": "8 years",
+      "cm": { "chest": 78, "waist": 76, "hip": 80 },
+      "in": { "chest": 30.75, "waist": 30, "hip": 31.5 }
+    },
+    {
+      "ageYears": 10,
+      "label": "10 years",
+      "cm": { "chest": 84, "waist": 82, "hip": 86 },
+      "in": { "chest": 33, "waist": 32.25, "hip": 33.75 }
+    },
+    {
+      "ageYears": 12,
+      "label": "12 years",
+      "cm": { "chest": 90, "waist": 88, "hip": 92 },
+      "in": { "chest": 35.5, "waist": 34.75, "hip": 36.25 }
+    },
+    {
+      "ageYears": 14,
+      "label": "14 years",
+      "cm": { "chest": 96, "waist": 94, "hip": 98 },
+      "in": { "chest": 37.75, "waist": 37, "hip": 38.5 }
+    }
+  ],
+  "sourcesAndRounding": {
+    "heights": "Baby lengths: unisex WHO Child Growth Standards median length-for-age at the midpoint of each band, rounded to the nearest centimetre. Ages 2–14: already agreed Tiny Cloth figures from rounded WHO median standing height-for-age.",
+    "girthsAndSewingLengths": "Judged independently as sensible sewing values, then rounded. Public anthropometric figures were a check on typical bodies, including WHO head circumference-for-age, UK BSI infant girths, Hungarian chest circumference, and published infant sitting-height and upper-arm figures. Not copied from Aldrich, Knotions, Nike, or any other published size table.",
+    "centimetres": "Whole centimetres, or half centimetres where a 1 cm step would skip a useful sewing increment.",
+    "inches": "Converted from centimetres and rounded to the nearest quarter inch.",
+    "agreedChildrenChart": "Ages 2–14 and the fuller-figure table are unchanged from the agreed children’s chart."
+  }
+}

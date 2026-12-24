@@ -24,6 +24,13 @@ export type SiteNav = {
   items: ItemGroup[];
 };
 
+export const STANDARD_MEASUREMENTS_LINK: NavLink = {
+  id: 'standard-measurements',
+  title: 'Standard Measurements',
+  href: '/foundations/standard-measurements',
+  status: 'draft',
+};
+
 function titleFromSlug(slug: string): string {
   return slug
     .split('-')
@@ -72,10 +79,20 @@ export function buildNav(
     groups.set(slug, list);
   }
 
+  const foundationLinks = sortByOrder(foundations).map((entry) =>
+    toLink('foundations', entry),
+  );
+  const takingIndex = foundationLinks.findIndex(
+    (link) => link.id === 'taking-measurements',
+  );
+  foundationLinks.splice(
+    takingIndex >= 0 ? takingIndex + 1 : foundationLinks.length,
+    0,
+    STANDARD_MEASUREMENTS_LINK,
+  );
+
   return {
-    foundations: sortByOrder(foundations).map((entry) =>
-      toLink('foundations', entry),
-    ),
+    foundations: foundationLinks,
     items: [...groups.entries()].map(([slug, entries]) => {
       const hub = entries.find((entry) => entry.id === slug);
       const rest = entries.filter((entry) => entry.id !== slug);

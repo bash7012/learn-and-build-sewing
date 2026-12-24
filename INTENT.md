@@ -32,7 +32,8 @@ Two ways to get a pattern, then one path to sew the garment.
 
 1. Draft a pattern from scratch.
    - From their own child's measurements, or
-   - From my standard measurements.
+   - From my standard measurements: the Tiny Cloth chart published at
+     `/foundations/standard-measurements`.
 2. Start from one of my patterns and alter it to fit their child.
    - This is grading a pattern to a custom fit.
    - Some of my patterns will be for sale. Some will be free.
@@ -56,9 +57,9 @@ Enough pieces to make up a basic closet for kids aged 0 to 14T:
 - Bloomers
 
 The site today starts smaller than this list: foundations (taking measurements,
-building a bodice block, using the block) and a baby onesie, with two ways to
-get the pattern and then shared sewing steps. The list above is the intended
-scope, not a claim that those pages exist yet.
+Tiny Cloth standard measurements, building a bodice block, using the block) and
+a baby onesie, with two ways to get the pattern and then shared sewing steps.
+The list above is the intended scope, not a claim that those pages exist yet.
 
 ## What stays true while the plan is still open
 
@@ -69,6 +70,10 @@ scope, not a claim that those pages exist yet.
   Construction, finishing, and bindings lean on the Reader's Digest
   *Complete Guide to Sewing*. Pages paraphrase and record what changed for
   my own children. They do not reproduce those books' instructions.
+- The published standard size set is Tiny Cloth standard measurements:
+  typical body figures from newborn to 14 years, stored in
+  `src/data/tiny-cloth-standard-measurements.json`. Measuring a real child
+  remains the preferred path. The chart is not a named child's measurements.
 - Public pages do not include a child's full name, face, school, address, or
   exact identifying measurements. First names or "the baby" are fine. The
   private sewing notes stay private. The same limit applies to the newsletter.
@@ -80,5 +85,3 @@ scope, not a claim that those pages exist yet.
   hear about new patterns and lessons.
 - How the Substack publication and the site point at each other.
 - Order of garments after the baby onesie.
-- What "my standard measurements" means as a published size set, separate
-  from a reader's own child.
