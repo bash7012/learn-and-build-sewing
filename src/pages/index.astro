@@ -11,6 +11,8 @@ const nav = buildNav(foundations, items);
 const foundationCopy: Record<string, string> = {
   'taking-measurements':
     'A way to get numbers you can trust before any later page.',
+  'standard-measurements':
+    'Tiny Cloth\'s published size set, from newborn to 14 years, for when you need a standard chart.',
   'building-a-bodice-block':
     'A children\'s bodice block from measurements, not from a store-bought pattern.',
   'using-the-block':
@@ -31,6 +33,10 @@ function firstImage(
 
 const foundationFallbacks: Record<string, { src: string; alt: string }> = {
   'taking-measurements': {
+    src: '/images/stock/sewing-table.jpg',
+    alt: 'Placeholder: a sewing machine beside folded fabric on a work table',
+  },
+  'standard-measurements': {
     src: '/images/stock/sewing-table.jpg',
     alt: 'Placeholder: a sewing machine beside folded fabric on a work table',
   },
@@ -97,7 +103,10 @@ const firstItem = nav.items[0];
     <p class="reference-intro">
       Two books sit under everything here. I take measurement points, children's
       blocks, and grading from Aldrich, and construction order, finishing, and
-      bindings from the Reader's Digest guide. Nothing on this site reproduces
+      bindings from the Reader's Digest guide. The published size set on this
+      site is Tiny Cloth's own{" "}
+      <a href="/foundations/standard-measurements">standard measurements</a>,
+      not a copy of Aldrich's charts. Nothing on this site reproduces
       their instructions: I work through a method, write it up in my own words,
       then record how it held up on a real garment and what I had to change for
       my own children. Both links go to the publishers' own pages.
@@ -122,8 +131,8 @@ const firstItem = nav.items[0];
           </svg>
         </a>
         <p class="reference-note">
-          Published by Wiley. My reference for measurements, children's bodice
-          blocks, and grading between sizes.
+          Published by Wiley. My reference for measurement points, children's
+          bodice blocks, and grading between sizes.
         </p>
       </li>
       <li class="reference">
@@ -164,8 +173,8 @@ const firstItem = nav.items[0];
   <section class="catalog" aria-labelledby="foundations-heading">
     <h2 class="section-title" id="foundations-heading">Foundations</h2>
     <p class="section-sub">
-      Method before garments: numbers you can trust, a block that fits, and how
-      to use it.
+      Method before garments: numbers you can trust, a published size set, a
+      block that fits, and how to use it.
     </p>
     <div class="card-grid">
       {nav.foundations.map((link, index) => (

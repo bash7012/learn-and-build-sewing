@@ -1,0 +1,273 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  columnLabels,
+  formatMeasurement,
+  measurementColumns,
+  measurementValue,
+  sizeRows,
+  tinyClothStandardMeasurements as chart,
+} from '../../data/tiny-cloth-standard-measurements';
+
+const pageDate = new Date('2026-12-24');
+const sources = [
+  'Tiny Cloth standard measurements, compiled for this site',
+  'WHO Child Growth Standards, used for rounded height and length figures',
+];
+---
+
+<BaseLayout
+  title="Standard Measurements"
+  kicker="Foundations"
+  status="draft"
+  date={pageDate}
+  sources={sources}
+  images={[]}
+>
+  <article class="article article-wide">
+    <p class="lead">
+      These are Tiny Cloth standard measurements: typical body figures for
+      sewing children’s clothes from newborn to 14 years. They are a published
+      size set, not finished garment sizes, and not a named child’s
+      measurements. For a real child, measure the child.
+    </p>
+    <p>
+      Choose a size by height first, then check chest. Ages and baby bands are
+      a guide only. Two children of the same age can differ by a full size or
+      more. Keep a real child’s exact numbers in private notes.
+    </p>
+    <p>
+      Baby height is recumbent length, crown to heel. From age 2, height is
+      standing height. These are unisex typical values. From about age 11,
+      girls often measure a little fuller at the hip and boys a little broader
+      at the chest and shoulder.
+    </p>
+    <p>
+      Start with <a href="/foundations/taking-measurements">Taking Measurements</a>{" "}
+      for how to use a tape on a moving child. Aldrich remains the reference
+      for measurement points, children’s blocks, and grading.
+    </p>
+
+    <h2>Centimetres</h2>
+    <h3>Baby and children’s guide</h3>
+    <div class="table-scroll">
+      <table class="measure-table">
+        <caption>Tiny Cloth standard body measurements in centimetres</caption>
+        <thead>
+          <tr>
+            <th scope="col">Size</th>
+            {measurementColumns.map((column) => (
+              <th scope="col">{columnLabels[column]}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {sizeRows.map((row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              {measurementColumns.map((column) => (
+                <td>{formatMeasurement(measurementValue(row, 'cm', column))}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Ages 2–14 are the figures already agreed for Tiny Cloth. Baby rows use
+      the same columns and the same method.
+    </p>
+    <p>
+      Each baby row is the typical body at the middle of the band: birth for
+      newborn, then 1½, 4½, 7½, 10½, 15 and 21 months. A baby near the top of
+      a band may already need the next row.
+    </p>
+
+    <h3>Fuller figure, chest / waist / hip</h3>
+    <p>
+      Use this when an older child’s girths sit well above the standard row
+      for their height. Lengths can stay with the height row.
+    </p>
+    <div class="table-scroll">
+      <table class="measure-table measure-table-compact">
+        <caption>Fuller-figure chest, waist, and hip in centimetres</caption>
+        <thead>
+          <tr>
+            <th scope="col">Age</th>
+            <th scope="col">Chest</th>
+            <th scope="col">Waist</th>
+            <th scope="col">Hip</th>
+          </tr>
+        </thead>
+        <tbody>
+          {chart.fullerFigure.map((row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              <td>{formatMeasurement(row.cm.chest)}</td>
+              <td>{formatMeasurement(row.cm.waist)}</td>
+              <td>{formatMeasurement(row.cm.hip)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Inches</h2>
+    <p>
+      Converted from the centimetre tables and rounded to the nearest quarter
+      inch.
+    </p>
+    <h3>Baby and children’s guide</h3>
+    <div class="table-scroll">
+      <table class="measure-table">
+        <caption>Tiny Cloth standard body measurements in inches</caption>
+        <thead>
+          <tr>
+            <th scope="col">Size</th>
+            {measurementColumns.map((column) => (
+              <th scope="col">{columnLabels[column]}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {sizeRows.map((row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              {measurementColumns.map((column) => (
+                <td>{formatMeasurement(measurementValue(row, 'in', column))}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Fuller figure, chest / waist / hip</h3>
+    <div class="table-scroll">
+      <table class="measure-table measure-table-compact">
+        <caption>Fuller-figure chest, waist, and hip in inches</caption>
+        <thead>
+          <tr>
+            <th scope="col">Age</th>
+            <th scope="col">Chest</th>
+            <th scope="col">Waist</th>
+            <th scope="col">Hip</th>
+          </tr>
+        </thead>
+        <tbody>
+          {chart.fullerFigure.map((row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              <td>{formatMeasurement(row.in.chest)}</td>
+              <td>{formatMeasurement(row.in.waist)}</td>
+              <td>{formatMeasurement(row.in.hip)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How to measure</h2>
+    <div class="table-scroll">
+      <table class="measure-table measure-table-notes">
+        <caption>Where to take each Tiny Cloth measurement</caption>
+        <thead>
+          <tr>
+            <th scope="col">Measurement</th>
+            <th scope="col">Where to take it</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Height</th>
+            <td>Babies: lying down, crown to heel. From age 2: barefoot, standing straight, floor to crown.</td>
+          </tr>
+          <tr>
+            <th scope="row">Chest</th>
+            <td>Around the fullest part of the chest, tape level.</td>
+          </tr>
+          <tr>
+            <th scope="row">Waist</th>
+            <td>Around the natural waist, usually the narrowest point. On a baby, take it where a waistband would sit.</td>
+          </tr>
+          <tr>
+            <th scope="row">Hip</th>
+            <td>Around the fullest part of the seat, tape level.</td>
+          </tr>
+          <tr>
+            <th scope="row">Back length</th>
+            <td>From the prominent bone at the nape to the waist.</td>
+          </tr>
+          <tr>
+            <th scope="row">Shoulder</th>
+            <td>Across the back from shoulder point to shoulder point.</td>
+          </tr>
+          <tr>
+            <th scope="row">Arm</th>
+            <td>From shoulder point to wrist bone, arm slightly bent.</td>
+          </tr>
+          <tr>
+            <th scope="row">Inside leg</th>
+            <td>From crotch to floor, or to the ankle if that is the garment length. On a baby, measure lying down with the leg gently straightened.</td>
+          </tr>
+          <tr>
+            <th scope="row">Neck</th>
+            <td>Around the base of the neck, tape sitting comfortably.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Ease</h2>
+    <p>
+      These are body measurements. Add wearing ease in the pattern: often
+      about 4–8 cm on the chest for a woven child’s top, more for outerwear,
+      and less for knitwear. Children grow quickly, so a little extra length
+      is usually more useful than a tight fit.
+    </p>
+    <p>
+      Baby hip and inside-leg figures are body measurements without a nappy.
+      A nappy adds girth at the seat and length through the crotch, so baby
+      bottoms and bodysuits need extra ease there. Neck openings on baby
+      clothes also need to pass the head; the neck figure is the base of the
+      neck, not head circumference.
+    </p>
+
+    <h2>Sources and rounding</h2>
+    <p>
+      This chart is a new compilation for Tiny Cloth. It does not reproduce
+      Aldrich, Knotions, Nike, or any other published size table, letter
+      codes, or layout.
+    </p>
+    <p>
+      <strong>Heights.</strong> Baby lengths are the unisex WHO Child Growth
+      Standards median length-for-age, taken at the middle of each band and
+      rounded to the nearest centimetre. Age 2–14 heights are the already
+      agreed figures, which follow rounded WHO median standing height-for-age.
+      WHO uses recumbent length under 24 months and standing height from 24
+      months; standing height is about 0.7 cm less than length.
+    </p>
+    <p>
+      <strong>Girths and sewing lengths.</strong> Chest, waist, hip, back
+      length, shoulder, arm, inside leg and neck were judged independently as
+      sensible sewing values, then rounded. Public growth and anthropometric
+      figures were used as a check on typical bodies: WHO head
+      circumference-for-age, UK BSI / Child Data infant girths and necks,
+      Hungarian Longitudinal Growth Study chest circumference, and published
+      infant sitting-height and upper-arm figures. Retail size guides were
+      looked at only as a range check. The published numbers are Tiny Cloth’s
+      own rounded size-set values, not a copy of any one source.
+    </p>
+    <p>
+      <strong>Rounding.</strong> Centimetres are whole numbers, or half
+      centimetres where a 1 cm step would skip a useful sewing increment.
+      Inches are the centimetre figures divided by 2.54 and rounded to the
+      nearest quarter inch.
+    </p>
+    <p>
+      The ages 2–14 rows and the fuller-figure table are unchanged from the
+      agreed children’s chart. Later pattern pages can reuse the same figures
+      from the site data file.
+    </p>
+  </article>
+</BaseLayout>

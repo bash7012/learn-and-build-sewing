@@ -10,7 +10,9 @@ images: []
 
 Start here because every later page depends on numbers you can trust. Kids' bodies change quickly, and they do not stand still, so this is as much about a method you can repeat as it is about the tape measure.
 
-Keep exact body measurements private. On this page, focus on *how* you measure, which size you are near, and what to do differently next time.
+Measure the child. That is the preferred path. Keep exact body measurements private. On this page, focus on *how* you measure, which size you are near, and what to do differently next time.
+
+When you need a size chart to compare against, use [Tiny Cloth standard measurements](/foundations/standard-measurements). Those figures are a published size set, not a substitute for measuring the child.
 
 ## Why children's measurements differ
 
@@ -43,7 +45,7 @@ For each point below, tick when it has been taken and write *how* it was taken â
 
 - [ ] Date the Aldrich edition in use
 - [ ] Note age, height, and weight privately
-- [ ] Compare against Aldrich children's charts
+- [ ] Compare against [Tiny Cloth standard measurements](/foundations/standard-measurements)
 - [ ] Record which size the child is *near* at chest, length, and any other key point â€” not the size to cut without checking
 - [ ] Link this session to [Building a Bodice Block](/foundations/building-a-bodice-block) when ready to draft
 
@@ -54,4 +56,5 @@ For each point below, tick when it has been taken and write *how* it was taken â
 
 ## Sources
 
-- Aldrich for measurement points, ease language, and children's size charts.
+- Aldrich for measurement points and ease language.
+- [Tiny Cloth standard measurements](/foundations/standard-measurements) for the published size set used on this site.
