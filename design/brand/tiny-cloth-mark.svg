@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="tiny cloth mark">
+  <title>tiny cloth mark</title>
+  <path d="M42 37 L24 43 L19 59 L35 53 L35 99 L35 101 L37 102 L91 102 L93 101 L93 99 L93 53 L109 59 L104 43 L86 37 C80.5 37 74.5 46 64 46 C53.5 46 47.5 37 42 37 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2.5"/>
+  <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="butt">
+    <path d="M48 86h4.8"/>
+    <path d="M56.6 86h4.8"/>
+    <path d="M65.2 86h4.8"/>
+    <path d="M72.5 86c4.5 0 8.5-2.4 11.5-8" stroke-linecap="round"/>
+  </g>
+  <circle cx="84" cy="78" r="2.9" fill="currentColor"/>
+</svg>
