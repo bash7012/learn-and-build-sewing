@@ -1,0 +1,12 @@
+---
+description: Keep replies short, useful, and easy to expand
+alwaysApply: true
+---
+
+# Succinct replies
+
+- Answer first. Include only the facts, decision, or next step needed to act.
+- Stay under about 100 words. A short list or table may replace prose when it is clearer.
+- If more would help, end with one question offering that detail.
+- Expand when the user asks, or when a warning, measurement, path, or step would be lost by staying short.
+- Do not pad with recap, caveats, or alternatives they did not ask about.
