@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="213" viewBox="0 0 1600 213" role="img" aria-labelledby="title desc">
+  <title id="title">tiny cloth — Etsy mini shop banner</title>
+  <desc id="desc">Full-bleed sewing photograph with a soft paper veil on the left, the Tiny Cloth tee mark, the name tiny cloth, and the line A5 sewing planner inserts. Preferred export: 1600×213 PNG via render_banners.py.</desc>
+  <defs>
+    <linearGradient id="veil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7f4ee" stop-opacity="0.92"/>
+      <stop offset="38%" stop-color="#f7f4ee" stop-opacity="0.78"/>
+      <stop offset="58%" stop-color="#f7f4ee" stop-opacity="0"/>
+    </linearGradient>
+    <style type="text/css"><![CDATA[
+      .name {
+        font-family: "Noto Serif", "Liberation Serif", Georgia, serif;
+        font-size: 58px;
+        font-weight: 400;
+        fill: #231f1c;
+        letter-spacing: 0.02em;
+      }
+      .tag {
+        font-family: Inter, "Liberation Sans", system-ui, sans-serif;
+        font-size: 26px;
+        font-weight: 500;
+        fill: #455234;
+        letter-spacing: 0.01em;
+      }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="213" fill="#e8d5c4"/>
+  <rect width="1600" height="213" fill="url(#veil)"/>
+  <image
+    href="tinycloth-mark-clear.png"
+    xlink:href="tinycloth-mark-clear.png"
+    x="108"
+    y="43"
+    width="191"
+    height="126"
+    preserveAspectRatio="xMidYMid meet"
+  />
+  <text class="name" x="325" y="125">tiny cloth</text>
+  <circle cx="585" cy="106" r="4" fill="#455234"/>
+  <text class="tag" x="605" y="125">A5 sewing planner inserts</text>
+</svg>
